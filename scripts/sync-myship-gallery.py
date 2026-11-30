@@ -56,6 +56,9 @@ IMG_EXTS = (".jpg", ".jpeg", ".png", ".webp")
 
 # 瑕疵／出清款：不建立、不顯示在官網（主理人指定，2026-08-28）
 DEFECT_RE = re.compile(r"微瑕|瑕疵|出清|NG款|NG品|B品|福利品|格外品")
+# 加購用的規格（小毛梳加購、加購領帶…）不是款式，不上官網；只綁在這種規格上的照片
+# （每項商品相簿裡的小毛梳宣傳照）也不進官網相簿（主理人指定，2026-11-30）
+ADDON_RE = re.compile(r"加購")
 
 # 同一張照片的判定門檻（dHash 64 bit ＋ aHash 64 bit 的漢明距離總和）
 DUP_IN_GALLERY = 4   # 賣場自己重複上傳的同一張
@@ -92,7 +95,7 @@ ID_MAP = {
     "2607301282787467": "59", "2608141305368095": "60", "2608221317091584": "61",
     "2608191312438228": "62", "2608191312410619": "63",
     # 2026-10-06 全量同步新增（編號照賣場建檔先後排）
-    "2609021333705522": "64", "2609041335604775": "65", "2609131349436525": "66",
+    "2609021333705522": "64", "2609131349436525": "66",
     "2609301371415301": "67",
     # #68 領帶：賣場 2026-10 下架後重新上架（舊賣場編號 2610061380029078 已消失），
     # 六色與 13 張照片完全相同，主理人指定沿用 #68（2026-10-19）
@@ -100,6 +103,17 @@ ID_MAP = {
     # 2026-10-19 全量同步新增（編號照賣場建檔先後排）
     "2610071381711096": "69", "2610141390997030": "70", "2610171395208737": "71",
     "2610171395216412": "72",
+    # 2026-11-30 全量同步新增（編號照賣場建檔先後排）；
+    # #65 鬆弛感草編包（2609041335604775）賣場下架，主理人指定自官網移除
+    "2610221402013147": "73",  # 戴著珍珠耳環的小鼠頭巾
+    "2611041420976138": "74",  # 麂皮保暖飛行帽
+    "2611041421110919": "75",  # 胖呼呼蝴蝶翅膀
+    "2611081427562539": "76",  # 休閒吊帶褲
+    "2611131434591339": "77",  # 精靈套裝 - 聖誕限定
+    "2611141435673741": "78",  # 完美剪裁褲
+    "2611171440000070": "79",  # 認真運動服套裝
+    "2611211445647176": "80",  # 棉花糖被窩（含枕頭）☁️💤
+    "2611291456767543": "81",  # 上班族商務套裝
 }
 
 # 永久不上架的照片（主理人逐張裁示，2026-10-06 建立）：
@@ -191,11 +205,13 @@ def parse_products(page):
         keep_imgs = {
             s.get("Cgds_CgimImagePath") for s in specs
             if not DEFECT_RE.search(s.get("Cgds_Spec") or "")
+            and not ADDON_RE.search(s.get("Cgds_Spec") or "")
         }
         dropped_specs = [s.get("Cgds_Spec") for s in specs if DEFECT_RE.search(s.get("Cgds_Spec") or "")]
         defect_only = {
             s.get("Cgds_CgimImagePath") for s in specs
-            if DEFECT_RE.search(s.get("Cgds_Spec") or "") and s.get("Cgds_CgimImagePath")
+            if (DEFECT_RE.search(s.get("Cgds_Spec") or "") or ADDON_RE.search(s.get("Cgds_Spec") or ""))
+            and s.get("Cgds_CgimImagePath")
         } - keep_imgs
         images = [
             i["Cgim_Image_Path"]
@@ -206,7 +222,7 @@ def parse_products(page):
         spec_images = {}
         for sp in specs:
             name, img = sp.get("Cgds_Spec") or "", sp.get("Cgds_CgimImagePath")
-            if img and img not in EXCLUDED_IMAGES and not DEFECT_RE.search(name):
+            if img and img not in EXCLUDED_IMAGES and not DEFECT_RE.search(name) and not ADDON_RE.search(name):
                 spec_images[name] = img
         out.append({
             "cgdd_id": obj["Cgdd_Id"],

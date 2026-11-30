@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <!-- 已開賣但賣場還沒有照片的商品用的佔位圖：米色底＋手縫虛線框＋衣架 -->
+  <rect width="1200" height="1200" fill="#F6EFDE"/>
+  <rect x="52" y="52" width="1096" height="1096" rx="36" fill="none" stroke="#C9B896" stroke-width="4" stroke-dasharray="18 14"/>
+  <g fill="none" stroke="#6B4A32" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 衣架：掛勾＋三角架 -->
+    <path d="M560 400 C560 365 585 345 610 345 C640 345 660 368 655 395 C650 420 600 425 600 455 L600 480"/>
+    <path d="M600 480 L380 610 C360 622 368 650 392 650 L808 650 C832 650 840 622 820 610 Z"/>
+  </g>
+  <circle cx="600" cy="480" r="10" fill="#C97B82"/>
+  <text x="600" y="800" text-anchor="middle" font-family="Quicksand, 'M PLUS Rounded 1c', 'Noto Sans TC', sans-serif" font-size="64" font-weight="700" letter-spacing="14" fill="#6B4A32">PHOTO SOON</text>
+  <text x="600" y="878" text-anchor="middle" font-family="'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="38" letter-spacing="6" fill="#7A6553">實拍照片準備中</text>
+</svg>

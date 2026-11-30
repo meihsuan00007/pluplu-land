@@ -30,6 +30,9 @@ DEFECT_RE = re.compile(r"微瑕|瑕疵|出清|NG款|NG品|B品|福利品|格外�
 # 訂金制的訂製品由 sync-myship-specs.py 的 FULL_PRICE 改成全額、規格名去掉「尾款」後才寫進 md。
 PAYMENT_RE = re.compile(r"尾款|訂金")
 
+# 加購用的規格（小毛梳加購、加購領帶…）也不是款式，不上官網（主理人指定，2026-11-30）
+ADDON_RE = re.compile(r"加購")
+
 
 def variant_stem(pid, vname):
     """商品編號＋規格名稱 → 規格圖片的檔名主體（去空格、斜線改連字號）"""
@@ -83,7 +86,7 @@ CATEGORY_OF = {
     "63": "top",        # 馬海毛質感毛衣
     # 2026-10-06 全量同步新增（66 泰服歸套裝為主理人指定）
     "64": "headwear",   # 三角頭巾（織女手工系列）
-    "65": "bag",        # 鬆弛感草編包
+    # （#65 鬆弛感草編包 2026-11 賣場下架，主理人指定自官網移除，65 缺號屬正常）
     "66": "set",        # 手工訂製泰服
     "67": "dress",      # 飄飄紗裙
     "68": "accessory",  # 2.5公分帥氣領帶
@@ -92,8 +95,18 @@ CATEGORY_OF = {
     "70": "set",        # 清宮小鼠服（手工訂製系列）
     "71": "dress",      # 亞麻圓領洋裝
     "72": "set",        # 條紋睡衣三件套（泰國訂製手工系列）
+    # 2026-11-30 全量同步新增（分類主理人確認）
+    "73": "headwear",  # 戴著珍珠耳環的小鼠頭巾
+    "74": "headwear",  # 麂皮保暖飛行帽
+    "75": "accessory", # 胖呼呼蝴蝶翅膀
+    "76": "bottom",    # 休閒吊帶褲
+    "77": "set",       # 精靈套裝 - 聖誕限定
+    "78": "bottom",    # 完美剪裁褲
+    "79": "set",       # 認真運動服套裝
+    "80": "accessory", # 棉花糖被窩（含枕頭）☁️💤
+    "81": "set",       # 上班族商務套裝
 }
-FESTIVE = {"33"}  # 節慶限定標籤
+FESTIVE = {"33", "77"}  # 節慶限定標籤（77 聖誕限定精靈套裝）
 
 SALE_BADGE = "⚡開幕優惠6折⚡"
 
@@ -159,7 +172,7 @@ def parse_products():
         variants = []
         for vm in re.finditer(r"^  - (.+)$", block, flags=re.M):
             # 瑕疵／出清款直接跳過，不進官網（主理人指定）
-            if DEFECT_RE.search(vm.group(1)) or PAYMENT_RE.search(vm.group(1)):
+            if DEFECT_RE.search(vm.group(1)) or PAYMENT_RE.search(vm.group(1)) or ADDON_RE.search(vm.group(1)):
                 continue
             parts = [p.strip() for p in vm.group(1).split("｜")]
             supply = "預購" if parts[0].startswith("預購") else "現貨"
