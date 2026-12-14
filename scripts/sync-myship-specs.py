@@ -40,10 +40,9 @@ def _load(name, filename):
 gallery = _load("sync_gallery", "sync-myship-gallery.py")
 build = _load("build_products", "build-products-json.py")
 
-# 官網手動整理、不跟賣場規格走的商品（主理人核准，2026-10-06）
-# 66 手工訂製泰服：賣場只有一個說明用的規格（文字與價格不時更換），
-#    官網依主理人指定整理成裙裝款／褲裝款兩款，皆 NT$ 590（2026-10-19 起標價販售中）
-KEEP_SITE = {"66"}
+# 官網手動整理、不跟賣場規格走的商品（主理人核准）
+# 2026-12-14：#66 泰服賣場到貨、改成顏色款式（褲裝 630／裙裝 620），主理人指定價格全部跟賣場同步，移出清單
+KEEP_SITE = set()
 
 # 訂金＋尾款制的手工訂製品：賣場規格標的是尾款 NT$ 100，官網改標描述裡的全額
 # （主理人指定，2026-10-19）。款式、現貨預購、庫存仍照賣場同步；規格名稱裡的
@@ -75,6 +74,7 @@ NAME_ALIAS = {
     "45": {"夢幻渲染彩紗裙（暫不補貨）": "夢幻渲染彩紗裙"},
     "64": {"現貨，三角頭巾 - 芥綠": "三角頭巾 - 芥綠"},   # 跟其他顏色同樣寫法
     "69": {"現貨，小毛梳 - 透明": "透明"},
+    "84": {"現貨，蜜蜂套裝": "洋裝款"},
     "77": {"精靈洋裝 - 聖誕限定": "洋裝款", "精靈褲裝 - 聖誕限定": "褲裝款"},             # 賣場品名改成「超好用小工具」，前綴對不上
     "30": {"6cm黑框透片（請備註方框/圓框，沒寫將隨機出貨）": "眼鏡 - 6cm - 黑框透片（請備註方框或圓框）"},
     "54": {"小羊頭套+澎澎洋裝小羊配色 套裝優惠": "小羊頭套＋澎澎洋裝套裝優惠"},
@@ -159,7 +159,8 @@ def store_variants(pid, obj, old_rows):
             else:
                 # 「商品名 - 款式」：前綴是商品名的一部分就拿掉，例「公主紗肩帶小香風洋裝 - 白」→「白」
                 pm = PREFIX_RE.match(bare)
-                if pm and build.variant_key(pm.group(1)) in build.variant_key(product_name):
+                # 只拆一層：「墨鏡 - 4.5cm - 黑框灰片」這種多段寫法維持原樣
+                if pm and not PREFIX_RE.match(pm.group(2)) and build.variant_key(pm.group(1)) in build.variant_key(product_name):
                     short = pm.group(2).strip()
                     old = old_by_key.get(build.variant_key(short))
                     name = old[1] if old else short
