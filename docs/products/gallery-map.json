@@ -335,7 +335,7 @@
       "assets/images/products/variants/35_長版（售完不補）.jpg",
       "assets/images/products/gallery/35-2608281325451121.jpg",
       "assets/images/products/variants/35_野餐藤編提籃.jpg",
-      "assets/images/products/variants/35_蝴蝶結（請於訂單備註款式A~I）.jpg"
+      "assets/images/products/variants/35_蝴蝶結+別針（需自行黏，請備註款式A~I）.jpg"
     ],
     "36": [
       "assets/images/products/36-lolita-flower-skirt.jpg"
@@ -378,11 +378,7 @@
       "assets/images/products/variants/40_栗棕色.jpg"
     ],
     "41": [
-      "assets/images/products/41-raincoat.jpg",
-      "assets/images/products/gallery/41-2605071160044884.jpg",
-      "assets/images/products/gallery/41-2605071160046323.jpg",
-      "assets/images/products/gallery/41-2605071160046285.jpg",
-      "assets/images/products/gallery/41-2605071160046108.jpg"
+      "assets/images/products/41-raincoat.jpg"
     ],
     "42": [
       "assets/images/products/42-soft-headpiece.jpg",
@@ -433,13 +429,13 @@
       "assets/images/products/49-striped-tee.jpg",
       "assets/images/products/gallery/49-2608101298752934.jpg",
       "assets/images/products/gallery/49-2608121301498500.jpg",
+      "assets/images/products/variants/49_灰白.jpg",
+      "assets/images/products/variants/49_綠白.jpg",
       "assets/images/products/variants/49_紅白.jpg",
       "assets/images/products/variants/49_深藍白.jpg",
       "assets/images/products/variants/49_黑白.jpg",
       "assets/images/products/variants/49_棕白.jpg",
-      "assets/images/products/variants/49_淺藍白.jpg",
-      "assets/images/products/variants/49_灰白.jpg",
-      "assets/images/products/variants/49_綠白.jpg"
+      "assets/images/products/variants/49_淺藍白.jpg"
     ],
     "50": [
       "assets/images/products/50-plaid-bow-dress.jpg",
@@ -558,7 +554,14 @@
       "assets/images/products/gallery/66-2612141478432128.jpg",
       "assets/images/products/gallery/66-2612141478432392.jpg",
       "assets/images/products/gallery/66-2612141478434069.jpg",
-      "assets/images/products/gallery/66-2612141478434112.jpg"
+      "assets/images/products/gallery/66-2612141478434112.jpg",
+      "assets/images/products/gallery/66-2612181484781289.jpg",
+      "assets/images/products/gallery/66-2612181484782259.jpg",
+      "assets/images/products/gallery/66-2612181484783000.jpg",
+      "assets/images/products/gallery/66-2612181484783523.jpg",
+      "assets/images/products/gallery/66-2612181484783780.jpg",
+      "assets/images/products/gallery/66-2612181484784862.jpg",
+      "assets/images/products/gallery/66-2612181484785208.jpg"
     ],
     "67": [
       "assets/images/products/67-tulle-skirt.jpg",
@@ -583,8 +586,9 @@
       "assets/images/products/gallery/70-2611121432983338.jpg",
       "assets/images/products/gallery/70-2610141390992428.jpg",
       "assets/images/products/gallery/70-2610141390992415.jpg",
-      "assets/images/products/gallery/70-2610141390992435.jpg",
       "assets/images/products/gallery/70-2610141390992434.jpg",
+      "assets/images/products/gallery/70-2612191485961609.jpg",
+      "assets/images/products/gallery/70-2612191485961668.jpg",
       "assets/images/products/gallery/70-2611121432912821.jpg",
       "assets/images/products/gallery/70-2611121432900401.jpg",
       "assets/images/products/gallery/70-2611121432900318.jpg",
@@ -675,9 +679,13 @@
       "assets/images/products/gallery/83-2612121475781949.jpg",
       "assets/images/products/gallery/83-2612121475781915.jpg"
     ],
-    "84": [],
     "85": [
       "assets/images/products/85-shibuya-gal.jpg"
+    ],
+    "86": [
+      "assets/images/products/86-peach-sun-headband.jpg",
+      "assets/images/products/gallery/86-2612181484873077.jpg",
+      "assets/images/products/gallery/86-2612181484873076.jpg"
     ]
   },
   "aliases": {
@@ -704,13 +712,13 @@
   "variant_images": {
     "01": {
       "現貨，芝麻灰鼠仔": "assets/images/products/variants/01_芝麻灰鼠仔.jpg",
-      "現貨，醬糰棕鼠仔": "assets/images/products/variants/01_醬糰棕鼠仔.jpg",
+      "現貨，麻糬白鼠仔": "assets/images/products/variants/01_麻糬白鼠仔.jpg",
       "現貨，黃豆米鼠仔": "assets/images/products/variants/01_黃豆米鼠仔.jpg",
-      "現貨，麻糬白鼠仔": "assets/images/products/variants/01_麻糬白鼠仔.jpg"
+      "現貨，醬糰棕鼠仔": "assets/images/products/variants/01_醬糰棕鼠仔.jpg"
     },
     "03": {
-      "預購，天使睡衣套裝 - 粉藍（含小帽帽）": "assets/images/products/variants/03_粉藍天使睡衣（含小帽帽）.jpg",
-      "預購，天使睡衣套裝 - 粉紅（含小帽帽）": "assets/images/products/variants/03_粉紅天使睡衣（含小帽帽）.jpg"
+      "現貨，天使睡衣套裝 - 粉藍（含小帽帽）": "assets/images/products/variants/03_粉藍天使睡衣（含小帽帽）.jpg",
+      "現貨，天使睡衣套裝 - 粉紅（含小帽帽）": "assets/images/products/variants/03_粉紅天使睡衣（含小帽帽）.jpg"
     },
     "04": {
       "現貨，元氣少女套裝": "assets/images/products/04-shirt-skirt-set.jpg"
@@ -725,17 +733,17 @@
       "現貨，紅底白點（售完不補）": "assets/images/products/gallery/05-2610311415019082.jpg"
     },
     "06": {
-      "現貨，深夜黑": "assets/images/products/variants/06_深夜黑.jpg",
       "現貨，暖陽黃": "assets/images/products/variants/06_暖陽黃.jpg",
       "現貨，晨霧綠": "assets/images/products/variants/06_晨霧綠.jpg",
       "現貨，初綻粉": "assets/images/products/variants/06_初綻粉.jpg",
       "現貨，奶油米": "assets/images/products/variants/06_奶油米.jpg",
-      "現貨，晴空藍": "assets/images/products/variants/06_晴空藍.jpg"
+      "現貨，晴空藍": "assets/images/products/variants/06_晴空藍.jpg",
+      "現貨，深夜黑": "assets/images/products/variants/06_深夜黑.jpg"
     },
     "07": {
-      "預購，深棕": "assets/images/products/gallery/07-2609111346054542.jpg",
+      "現貨，黑": "assets/images/products/variants/07_黑.jpg",
       "現貨，白": "assets/images/products/gallery/07-2610311415021322.jpg",
-      "現貨，黑": "assets/images/products/variants/07_黑.jpg"
+      "現貨，深棕": "assets/images/products/gallery/07-2609111346054542.jpg"
     },
     "08": {
       "現貨，經典正圓": "assets/images/products/variants/08_經典正圓.jpg",
@@ -744,16 +752,16 @@
       "現貨，不規則香檳色": "assets/images/products/variants/08_不規則香檳色.jpg"
     },
     "09": {
-      "現貨，小香風洋裝 - 長版紫": "assets/images/products/variants/09_小香風洋裝-長版紫.jpg",
       "現貨，小香風洋裝 - 長版藍": "assets/images/products/variants/09_小香風洋裝-長版藍.jpg",
       "現貨，小香風洋裝 - 短版綠": "assets/images/products/variants/09_小香風洋裝-短版綠.jpg",
-      "現貨，小香風洋裝 - 短版棕": "assets/images/products/variants/09_小香風洋裝-短版棕.jpg"
+      "現貨，小香風洋裝 - 短版棕": "assets/images/products/variants/09_小香風洋裝-短版棕.jpg",
+      "現貨，小香風洋裝 - 長版紫（到貨後上架）": "assets/images/products/variants/09_小香風洋裝-長版紫.jpg"
     },
     "10": {
       "現貨，米色": "assets/images/products/10-work-apron.jpg"
     },
     "11": {
-      "現貨，淺藍": "assets/images/products/11-denim-overalls.jpg"
+      "現貨，淺藍（暫不補貨）": "assets/images/products/11-denim-overalls.jpg"
     },
     "13": {
       "現貨，蘋果（售完不補）": "assets/images/products/variants/13_蘋果.jpg",
@@ -770,7 +778,7 @@
       "現貨，針織相機包": "assets/images/products/variants/17_針織相機包.jpg"
     },
     "18": {
-      "現貨，格紋小布包 - 紅": "assets/images/products/18-strawhat.jpg",
+      "現貨，格紋小布包 - 紅（到貨後上架）": "assets/images/products/18-strawhat.jpg",
       "現貨，格紋小布包 - 藍": "assets/images/products/variants/18_格紋小布包-藍.jpg",
       "現貨，格紋小布包 - 粉": "assets/images/products/variants/18_格紋小布包-粉.jpg"
     },
@@ -786,27 +794,27 @@
       "現貨，【韓國直送】鋁罐飲料": "assets/images/products/variants/20_【韓國直送】鋁罐飲料.jpg",
       "現貨，【韓國直送】鋁罐百事": "assets/images/products/variants/20_【韓國直送】鋁罐百事.jpg",
       "現貨，【韓國直送】 鋁罐雪碧": "assets/images/products/variants/20_【韓國直送】鋁罐雪碧.jpg",
+      "現貨，棒棒糖 - 橘紅白": "assets/images/products/variants/20_棒棒糖-橘紅白.jpg",
       "現貨，棒棒糖 - 橘黃白": "assets/images/products/variants/20_棒棒糖-橘黃白.jpg",
-      "現貨，鼠鼠棒棒糖 - 草莓紅（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-草莓紅.jpg",
       "現貨，鼠鼠棒棒糖 - 可樂棕（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-可樂棕.jpg",
       "現貨，鼠鼠棒棒糖 - 鳳梨黃（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-鳳梨黃.jpg",
-      "現貨，鼠鼠棒棒糖 - 蘇打藍（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-蘇打藍.jpg",
-      "現貨，棒棒糖 - 橘紅白": "assets/images/products/variants/20_棒棒糖-橘紅白.jpg",
-      "現貨，招財金元寶（含黃色蠟繩）": "assets/images/products/variants/20_招財金元寶（含黃色蠟繩）.jpg",
       "現貨，【韓國直送】 牛奶": "assets/images/products/variants/20_【韓國直送】牛奶.jpg",
       "現貨，【韓國直送】燒酒": "assets/images/products/variants/20_【韓國直送】燒酒.jpg",
       "現貨，【韓國直送】綠色汽水（吧?）": "assets/images/products/variants/20_【韓國直送】綠色汽水（吧？）.jpg",
       "現貨，【韓國直送】鋁罐可樂": "assets/images/products/variants/20_【韓國直送】鋁罐可樂.jpg",
       "現貨，【韓國直送】棒棒冰 - 黃綠": "assets/images/products/variants/20_【韓國直送】棒棒冰-黃綠.jpg",
-      "現貨，鼠鼠棒棒糖 - 蜜桃粉（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-蜜桃粉.jpg",
       "現貨，【韓國直送】棒棒冰 - 粉紅": "assets/images/products/variants/20_【韓國直送】棒棒冰-粉紅.jpg",
       "現貨，【韓國直送】 棒棒冰 - 橘": "assets/images/products/variants/20_【韓國直送】棒棒冰-橘.jpg",
+      "現貨，鼠鼠棒棒糖 - 草莓紅（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-草莓紅.jpg",
+      "現貨，鼠鼠棒棒糖 - 蜜桃粉（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-蜜桃粉.jpg",
+      "現貨，鼠鼠棒棒糖 - 蘇打藍（售完不補）": "assets/images/products/variants/20_鼠鼠棒棒糖-蘇打藍.jpg",
+      "現貨，招財金元寶（含黃色蠟繩）": "assets/images/products/variants/20_招財金元寶（含黃色蠟繩）.jpg",
       "現貨，瓶裝芬達": "assets/images/products/variants/20_瓶裝芬達.jpg",
       "現貨，起司": "assets/images/products/variants/20_瓶裝芬達.jpg",
       "現貨，鋁箔包柳橙汁": "assets/images/products/variants/20_瓶裝芬達.jpg"
     },
     "21": {
-      "預購，細閃燈芯絨斗篷": "assets/images/products/variants/21_細閃燈芯絨斗篷.jpg",
+      "現貨，細閃燈芯絨斗篷": "assets/images/products/variants/21_細閃燈芯絨斗篷.jpg",
       "現貨，細閃燈芯絨洋裝": "assets/images/products/variants/21_細閃燈芯絨洋裝.jpg"
     },
     "22": {
@@ -814,8 +822,8 @@
       "現貨，栗子咖啡": "assets/images/products/gallery/22-2606241230090553.jpg"
     },
     "23": {
-      "預購，紅格紋": "assets/images/products/variants/23_紅格紋.jpg",
       "現貨，棕（配米白色脖圍）": "assets/images/products/variants/23_棕（配米白色脖圍）.jpg",
+      "現貨，紅格紋": "assets/images/products/variants/23_紅格紋.jpg",
       "現貨，紅": "assets/images/products/variants/23_紅.jpg",
       "預購，棕格紋（售完不補）": "assets/images/products/variants/23_棕格紋.jpg"
     },
@@ -841,63 +849,63 @@
       "現貨，爆米花 - 粉🩷（售完不補）": "assets/images/products/variants/27_爆米花-粉🩷.jpg"
     },
     "29": {
-      "預購，墨鏡 - 4.5cm - 黑框灰片": "assets/images/products/variants/29_墨鏡-4.5cm-黑框灰片.jpg",
       "現貨，眼鏡 - 4.5cm - 透棕框": "assets/images/products/variants/29_眼鏡-4.5cm-透棕框.jpg",
+      "現貨，墨鏡 - 4.5cm - 黑框灰片": "assets/images/products/variants/29_墨鏡-4.5cm-黑框灰片.jpg",
       "現貨，眼鏡 - 4.5cm - 黑框透片": "assets/images/products/variants/29_眼鏡-4.5cm-黑框透片.jpg",
       "現貨，眼鏡 - 4.5cm - 透灰": "assets/images/products/variants/29_眼鏡-4.5cm-透灰.jpg",
       "現貨，蛙鏡護目鏡 - 4.5cm - 黑": "assets/images/products/gallery/29-2607011240366333.jpg",
       "現貨，眼鏡 - 4.5cm - 黑框藍片": "assets/images/products/variants/29_眼鏡-4.5cm-黑框藍片.jpg",
-      "現貨，眼鏡 - 4.5cm - 黑框茶片": "assets/images/products/variants/29_眼鏡-4.5cm-黑框茶片.jpg",
       "現貨，眼鏡 - 4.5cm - 透框藍片": "assets/images/products/variants/29_眼鏡-4.5cm-透框藍片.jpg",
       "現貨，眼鏡 - 4.5cm - 透框湖綠": "assets/images/products/variants/29_眼鏡-4.5cm-透框湖綠.jpg",
       "現貨，墨鏡 - 4.5cm - 白框": "assets/images/products/variants/29_墨鏡-4.5cm-白框.jpg",
       "現貨，眼鏡 - 4.5cm - 棕框茶片": "assets/images/products/variants/29_眼鏡-4.5cm-棕框茶片.jpg",
-      "預購，眼鏡 - 4.5cm - 豹紋框透片": "assets/images/products/gallery/29-2612011459892274.jpg"
+      "現貨，眼鏡 - 4.5cm - 豹紋框透片": "assets/images/products/gallery/29-2612011459892274.jpg",
+      "現貨，眼鏡 - 4.5cm - 黑框茶片": "assets/images/products/variants/29_眼鏡-4.5cm-黑框茶片.jpg"
     },
     "30": {
       "現貨，眼鏡 - 6cm - 漸層藍粉": "assets/images/products/variants/30_眼鏡-6cm-漸層藍粉.jpg",
       "現貨，眼鏡 - 6cm - 透框湖綠": "assets/images/products/variants/30_眼鏡-6cm-透框湖綠.jpg",
       "現貨，眼鏡 - 6cm - 透框藍片": "assets/images/products/30-glasses-6cm.jpg",
-      "預購，眼鏡 - 6cm - 漸層粉綠": "assets/images/products/variants/30_眼鏡-6cm-漸層粉綠.jpg",
       "現貨，眼鏡 - 6cm - 透框粉橘": "assets/images/products/variants/30_眼鏡-6cm-透框粉橘.jpg",
       "現貨，眼鏡 - 6cm - 黑框藍片": "assets/images/products/variants/30_眼鏡-6cm-黑框藍片.jpg",
       "現貨，墨鏡 - 6cm - 黑框": "assets/images/products/variants/30_墨鏡-6cm-黑框.jpg",
       "現貨，眼鏡 - 6cm - 黑框茶片": "assets/images/products/variants/30_眼鏡-6cm-黑框茶片.jpg",
       "現貨，墨鏡 - 6cm - 白框": "assets/images/products/variants/30_墨鏡-6cm-白框.jpg",
+      "6cm黑框透片（請備註方框/圓框，沒寫將隨機出貨）": "assets/images/products/variants/30_眼鏡-6cm-黑框透片（請備註方框或圓框）.jpg",
       "現貨，護目鏡 - 6cm - 透明": "assets/images/products/variants/30_護目鏡-6cm-透明.jpg",
       "現貨，貓眼造型墨鏡 - 6cm - 白框黑片": "assets/images/products/variants/30_貓眼造型墨鏡-6cm-白框黑片.jpg",
-      "6cm黑框透片（請備註方框/圓框，沒寫將隨機出貨）": "assets/images/products/variants/30_眼鏡-6cm-黑框透片（請備註方框或圓框）.jpg",
-      "預購，眼鏡 - 6cm - 透框茶片": "assets/images/products/variants/30_眼鏡-6cm-透框茶片.jpg",
-      "預購，眼鏡 - 6cm - 粉框粉片": "assets/images/products/variants/30_眼鏡-6cm-粉框粉片.jpg",
+      "預購，眼鏡 - 6cm - 漸層粉綠": "assets/images/products/variants/30_眼鏡-6cm-漸層粉綠.jpg",
       "現貨，眼鏡 - 6cm - 漸層粉黃（售完不補）": "assets/images/products/variants/30_眼鏡-6cm-漸層粉黃（售完不補）.jpg",
-      "現貨，眼鏡 - 6cm - 透棕框": "assets/images/products/gallery/30-2607061247195435.jpg"
+      "現貨，眼鏡 - 6cm - 透棕框": "assets/images/products/gallery/30-2607061247195435.jpg",
+      "預購，眼鏡 - 6cm - 透框茶片": "assets/images/products/variants/30_眼鏡-6cm-透框茶片.jpg",
+      "預購，眼鏡 - 6cm - 粉框粉片": "assets/images/products/variants/30_眼鏡-6cm-粉框粉片.jpg"
     },
     "31": {
-      "現貨，草莓白粉": "assets/images/products/variants/31_草莓白粉.jpg",
-      "現貨，蝴蝶結白藍": "assets/images/products/variants/31_蝴蝶結白藍.jpg",
-      "現貨，小花粉藍": "assets/images/products/variants/31_小花粉藍.jpg",
-      "現貨，小花黃粉": "assets/images/products/variants/31_小花黃粉.jpg",
-      "現貨，蝴蝶結黃紫": "assets/images/products/variants/31_蝴蝶結黃紫.jpg",
-      "現貨，櫻桃黃白": "assets/images/products/variants/31_櫻桃黃白.jpg",
+      "現貨，柑仔白橘": "assets/images/products/variants/31_柑仔白橘.jpg",
       "現貨，櫻桃黃粉": "assets/images/products/variants/31_櫻桃黃粉.jpg",
-      "預購，柑仔白橘": "assets/images/products/variants/31_柑仔白橘.jpg",
-      "現貨，櫻桃藍紅": "assets/images/products/variants/31_櫻桃藍紅.jpg",
+      "現貨，櫻桃黃白": "assets/images/products/variants/31_櫻桃黃白.jpg",
+      "現貨，蝴蝶結黃紫": "assets/images/products/variants/31_蝴蝶結黃紫.jpg",
       "現貨，櫻桃藍白": "assets/images/products/variants/31_櫻桃藍白.jpg",
+      "現貨，小花黃粉": "assets/images/products/variants/31_小花黃粉.jpg",
+      "現貨，櫻桃藍紅": "assets/images/products/variants/31_櫻桃藍紅.jpg",
+      "現貨，小花粉藍": "assets/images/products/variants/31_小花粉藍.jpg",
+      "現貨，蝴蝶結白藍": "assets/images/products/variants/31_蝴蝶結白藍.jpg",
+      "現貨，草莓白粉": "assets/images/products/variants/31_草莓白粉.jpg",
       "現貨，熊熊藍（目前售完不補，斷貨中）": "assets/images/products/variants/31_熊熊藍（售完不補）.jpg",
-      "現貨，寶寶藍": "assets/images/products/variants/31_寶寶藍.jpg",
+      "現貨，寶寶藍（目前售完不補，斷貨中）": "assets/images/products/variants/31_寶寶藍.jpg",
       "現貨，蘋果切片（目前售完不補，斷貨中）": "assets/images/products/variants/31_蘋果切片.jpg"
     },
     "32": {
-      "預購，金旗頭（中分彈力繩款）": "assets/images/products/gallery/32-2606111210325434.jpg",
-      "預購，粉旗頭（中分彈力繩款）": "assets/images/products/variants/32_粉旗頭（中分彈力繩款）.jpg",
-      "預購，紫旗頭（中分彈力繩款）": "assets/images/products/variants/32_紫旗頭（中分彈力繩款）.jpg",
-      "預購，莞嬪嬛嬛最得朕心": "assets/images/products/gallery/32-2611121432920970.jpg",
-      "預購，瑛貴人三阿哥退下": "assets/images/products/gallery/32-2611191443021966.jpg",
-      "預購，皇帝帽（彈力繩款）": "assets/images/products/variants/32_皇帝帽（彈力繩款）.jpg",
-      "預購，莞貴人縹色玉纖纖": "assets/images/products/gallery/32-2611121432920862.jpg"
+      "預購1月底前出貨，金旗頭（中分彈力繩款）": "assets/images/products/gallery/32-2606111210325434.jpg",
+      "預購1月底前出貨，皇帝帽（彈力繩款）": "assets/images/products/variants/32_皇帝帽（彈力繩款）.jpg",
+      "預購1月底前出貨，莞貴人縹色玉纖纖": "assets/images/products/gallery/32-2611121432920862.jpg",
+      "預購1月底前出貨，莞嬪嬛嬛最得朕心": "assets/images/products/gallery/32-2611121432920970.jpg",
+      "預購1月底前出貨，瑛貴人三阿哥退下": "assets/images/products/gallery/32-2611191443021966.jpg",
+      "預購1月底前出貨，粉旗頭（中分彈力繩款）": "assets/images/products/variants/32_粉旗頭（中分彈力繩款）.jpg",
+      "預購1月底前出貨，紫旗頭（中分彈力繩款）": "assets/images/products/variants/32_紫旗頭（中分彈力繩款）.jpg"
     },
     "33": {
-      "預購，南瓜套裝": "assets/images/products/33-halloween-pumpkin-bag.jpg"
+      "現貨，南瓜套裝（到貨後上架）": "assets/images/products/33-halloween-pumpkin-bag.jpg"
     },
     "34": {
       "現貨，蕾絲蝴蝶結洋裝 - 灰": "assets/images/products/gallery/34-2605271188586312.jpg"
@@ -905,16 +913,16 @@
     "35": {
       "現貨，流蘇牛仔洋裝 - 短版": "assets/images/products/gallery/35-2608281325451121.jpg",
       "現貨，野餐藤編提籃": "assets/images/products/variants/35_野餐藤編提籃.jpg",
-      "現貨，蝴蝶結（請於訂單備註款式A~I）": "assets/images/products/variants/35_蝴蝶結（請於訂單備註款式A~I）.jpg",
+      "現貨，蝴蝶結+別針（需自行黏，請備註款式A~I）": "assets/images/products/variants/35_蝴蝶結+別針（需自行黏，請備註款式A~I）.jpg",
       "現貨，長版（目前售完不補，斷貨中）": "assets/images/products/variants/35_長版（售完不補）.jpg"
     },
     "37": {
       "現貨，條紋藍底黃條": "assets/images/products/variants/37_條紋藍底黃條.jpg",
-      "現貨，灰底白滾邊": "assets/images/products/variants/37_灰底白滾邊.jpg",
       "現貨，細條紋藍白": "assets/images/products/variants/37_細條紋藍白.jpg",
       "現貨，麻花棕": "assets/images/products/gallery/37-2610221401918238.jpg",
       "現貨，麻花酒紅": "assets/images/products/gallery/37-2610221401918253.jpg",
-      "現貨，麻花米": "assets/images/products/variants/37_麻花米.jpg"
+      "現貨，麻花米": "assets/images/products/variants/37_麻花米.jpg",
+      "現貨，灰底白滾邊": "assets/images/products/variants/37_灰底白滾邊.jpg"
     },
     "38": {
       "現貨，黑（售完不補）": "assets/images/products/variants/38_黑.jpg",
@@ -925,25 +933,25 @@
       "現貨，透明黑拉桿": "assets/images/products/variants/39_透明黑拉桿.jpg"
     },
     "40": {
-      "現貨，軟Q毛毛圍脖 - 栗棕色": "assets/images/products/variants/40_栗棕色.jpg",
-      "現貨，軟Q毛毛圍脖 - 米白色": "assets/images/products/variants/40_米白色.jpg"
+      "現貨，軟Q毛毛圍脖 - 米白色": "assets/images/products/variants/40_米白色.jpg",
+      "現貨，軟Q毛毛圍脖 - 栗棕色": "assets/images/products/variants/40_栗棕色.jpg"
     },
     "42": {
       "現貨，咕咕雞": "assets/images/products/variants/42_咕咕雞.jpg",
       "現貨，蘋果（含斜背蘋果裝飾）": "assets/images/products/42-soft-headpiece.jpg"
     },
     "43": {
-      "現貨，毛絨絨斗篷披肩 - 栗子棕": "assets/images/products/variants/43_栗子棕.jpg",
+      "現貨，毛絨絨斗篷披肩 - 莓果紅": "assets/images/products/variants/43_莓果紅.jpg",
       "現貨，毛絨絨斗篷披肩 - 森林綠": "assets/images/products/variants/43_森林綠.jpg",
-      "現貨，毛絨絨斗篷披肩 - 莓果紅": "assets/images/products/variants/43_莓果紅.jpg"
+      "現貨，毛絨絨斗篷披肩 - 栗子棕": "assets/images/products/variants/43_栗子棕.jpg"
     },
     "46": {
       "現貨，粉（目前售完不補，斷貨中）": "assets/images/products/variants/46_粉（售完不補）.jpg"
     },
     "48": {
+      "現貨，茉莉白": "assets/images/products/gallery/48-2608261323054364.jpg",
       "現貨，丁香紫": "assets/images/products/gallery/48-2608261323054264.jpg",
       "現貨，水仙黃": "assets/images/products/gallery/48-2608261323054292.jpg",
-      "現貨，茉莉白": "assets/images/products/gallery/48-2608261323054364.jpg",
       "現貨，暮瑰粉": "assets/images/products/gallery/48-2608261323054352.jpg"
     },
     "49": {
@@ -956,11 +964,11 @@
       "現貨，淺藍白": "assets/images/products/variants/49_淺藍白.jpg"
     },
     "50": {
-      "現貨，粉紅色": "assets/images/products/variants/50_粉紅色.jpg",
+      "現貨，藍色": "assets/images/products/50-plaid-bow-dress.jpg",
+      "現貨，黃色": "assets/images/products/variants/50_黃色.jpg",
       "現貨，紫色": "assets/images/products/variants/50_紫色.jpg",
       "現貨，綠色": "assets/images/products/variants/50_綠色.jpg",
-      "現貨，藍色": "assets/images/products/50-plaid-bow-dress.jpg",
-      "現貨，黃色": "assets/images/products/variants/50_黃色.jpg"
+      "現貨，粉紅色": "assets/images/products/variants/50_粉紅色.jpg"
     },
     "51": {
       "現貨，點點派對裙": "assets/images/products/51-dot-party-dress.jpg"
@@ -977,9 +985,9 @@
       "現貨，樂不濕鼠封底款-粉粉火鶴": "assets/images/products/52-swim-ring.jpg"
     },
     "55": {
-      "預購，范特西紅": "assets/images/products/variants/55_范特西紅.jpg",
-      "現貨，芥末黃": "assets/images/products/variants/55_芥末黃.jpg",
-      "預購，街頭灰": "assets/images/products/variants/55_街頭灰.jpg",
+      "現貨，范特西紅（售完不補）": "assets/images/products/variants/55_范特西紅.jpg",
+      "現貨，芥末黃（售完不補）": "assets/images/products/variants/55_芥末黃.jpg",
+      "現貨，街頭灰（售完不補）": "assets/images/products/variants/55_街頭灰.jpg",
       "現貨，酷帥黑（售完不補）": "assets/images/products/variants/55_酷帥黑.jpg"
     },
     "58": {
@@ -988,12 +996,12 @@
       "現貨，白": "assets/images/products/variants/58_白.jpg"
     },
     "63": {
-      "現貨，奶白": "assets/images/products/gallery/63-2608241319367629.jpg",
       "現貨，粉紅": "assets/images/products/variants/63_粉紅.jpg",
       "現貨，深咖": "assets/images/products/variants/63_深咖.jpg",
       "現貨，淺藍": "assets/images/products/variants/63_淺藍.jpg",
       "現貨，緋紅": "assets/images/products/variants/63_緋紅.jpg",
-      "現貨，霧灰": "assets/images/products/variants/63_霧灰.jpg"
+      "現貨，奶白（到貨後上架）": "assets/images/products/gallery/63-2608241319367629.jpg",
+      "現貨，霧灰（到貨後上架）": "assets/images/products/variants/63_霧灰.jpg"
     },
     "66": {
       "現貨，宮廷絳紅 - 褲裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612141478429129.jpg",
@@ -1004,6 +1012,13 @@
       "現貨，初陽暖金 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612141478432128.jpg",
       "現貨，午夜星幕 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612141478432392.jpg",
       "現貨，琉璃冰晶 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612141478434069.jpg",
+      "現貨，朱閣絳紗 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612181484781289.jpg",
+      "現貨，桃之夭夭 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612181484782259.jpg",
+      "現貨，青宮御苑 - 褲裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612181484783000.jpg",
+      "現貨，暮霧煙紫 - 褲裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612181484783523.jpg",
+      "現貨，金閣粉黛 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612181484783780.jpg",
+      "現貨，翡翠白玉 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612181484784862.jpg",
+      "現貨，金殿墨錦 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612181484785208.jpg",
       "現貨，銀月丁香 - 裙裝✨贈收納盒＆小毛梳": "assets/images/products/gallery/66-2612141478434112.jpg"
     },
     "68": {
@@ -1016,17 +1031,19 @@
     },
     "70": {
       "預購，清宮小鼠服 - 惠嬪我就不能醉一回嗎": "assets/images/products/gallery/70-2611121432912821.jpg",
-      "現貨，清宮小鼠服 - 莞貴人縹色玉纖纖": "assets/images/products/gallery/70-2611121432900401.jpg",
-      "現貨，清宮小鼠服 - 莞嬪嬛嬛最得朕心": "assets/images/products/gallery/70-2611121432900318.jpg",
+      "預購，清宮小鼠服 - 莞嬪嬛嬛最得朕心": "assets/images/products/gallery/70-2611121432900318.jpg",
       "預購，清宮小鼠服 - 華妃那就賞夏常在一丈紅吧": "assets/images/products/gallery/70-2611121432957731.jpg",
       "預購，清宮小鼠服 - 瑛貴人三阿哥退下": "assets/images/products/gallery/70-2611121432957709.jpg",
-      "現貨，清宮小鼠服 - 熹貴妃讓我覺得5B2C": "assets/images/products/gallery/70-2611121432978625.jpg",
+      "現貨，清宮小鼠服 - 浣碧又著粉鞋未免俗氣": "assets/images/products/gallery/70-2611121432971294.jpg",
+      "不定期掉落現貨，清宮小鼠服 - 水光浮荷影": "assets/images/products/gallery/70-2612191485961609.jpg",
+      "預購，清宮小鼠服 - 莞貴人縹色玉纖纖": "assets/images/products/gallery/70-2611121432900401.jpg",
       "現貨，清宮小鼠服 - 刀鋒寶貝是我生性就不愛笑": "assets/images/products/gallery/70-2611121432899632.jpg",
-      "現貨，清宮小鼠服 - 浣碧又著粉鞋未免俗氣": "assets/images/products/gallery/70-2611121432971294.jpg"
+      "預購，清宮小鼠服 - 熹貴妃讓我覺得5B2C": "assets/images/products/gallery/70-2611121432978625.jpg",
+      "不定期掉落現貨，清宮小鼠服 - 粉色嬌嫩": "assets/images/products/gallery/70-2612191485961668.jpg"
     },
     "71": {
-      "現貨，藍": "assets/images/products/gallery/71-2610171395206939.jpg",
-      "現貨，粉": "assets/images/products/71-linen-dress.jpg"
+      "現貨，粉": "assets/images/products/71-linen-dress.jpg",
+      "現貨，藍": "assets/images/products/gallery/71-2610171395206939.jpg"
     },
     "77": {
       "現貨，精靈洋裝 - 聖誕限定✨贈收納盒＆小毛梳": "assets/images/products/gallery/77-2611131434588165.jpg",
@@ -1036,10 +1053,10 @@
       "現貨，棉花糖被窩": "assets/images/products/80-marshmallow-bed.jpg"
     },
     "83": {
-      "現貨，兜風網袋 - 蝶豆花冰茶（無金屬扣）": "assets/images/products/gallery/83-2612121475781374.jpg",
-      "現貨，兜風網袋 - 檸檬蘇打（無金屬扣）": "assets/images/products/gallery/83-2612121475781949.jpg",
-      "現貨，兜風網袋 - 葡萄果昔（無金屬扣）": "assets/images/products/gallery/83-2612121475781915.jpg",
-      "現貨，兜風網袋 - 海鹽奶蓋（無金屬扣）": "assets/images/products/gallery/83-2612121475781408.jpg"
+      "現貨，蝶豆花冰茶（無金屬扣）": "assets/images/products/gallery/83-2612121475781374.jpg",
+      "現貨，海鹽奶蓋（無金屬扣）": "assets/images/products/gallery/83-2612121475781408.jpg",
+      "現貨，檸檬蘇打（無金屬扣）": "assets/images/products/gallery/83-2612121475781949.jpg",
+      "現貨，葡萄果昔（無金屬扣）": "assets/images/products/gallery/83-2612121475781915.jpg"
     }
   }
 }

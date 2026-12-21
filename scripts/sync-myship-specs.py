@@ -54,6 +54,10 @@ FULL_PRICE = {
 # 賣場在款式名後面加的贈品字樣（✨贈收納盒＆小毛梳），官網款式名不帶（主理人指定，2026-11-30）
 GIFT_RE = re.compile(r"\s*✨?\s*贈收納.*$")
 
+# 賣場在款式名裡寫的出貨／補貨狀態註記，官網款式名不帶（現貨預購與庫存另外照賣場同步，2026-12-21）
+STATUS_RE = re.compile(r"[（(](?:到貨後上架|暫不補貨)[）)]|[，,]\s*到貨後上架")
+LEAD_RE = re.compile(r"^(?:預購\d+月(?:底|中|初)?前?出貨|不定期掉落現貨)\s*[，,]\s*")
+
 # 「商品名 - 款式」寫法的分隔號（賣場 2026-11 把很多款式名前面加上了商品名）
 PREFIX_RE = re.compile(r"^(.+?)\s*[-－]\s*(.+)$")
 
@@ -74,7 +78,6 @@ NAME_ALIAS = {
     "45": {"夢幻渲染彩紗裙（暫不補貨）": "夢幻渲染彩紗裙"},
     "64": {"現貨，三角頭巾 - 芥綠": "三角頭巾 - 芥綠"},   # 跟其他顏色同樣寫法
     "69": {"現貨，小毛梳 - 透明": "透明"},
-    "84": {"現貨，蜜蜂套裝": "洋裝款"},
     "77": {"精靈洋裝 - 聖誕限定": "洋裝款", "精靈褲裝 - 聖誕限定": "褲裝款"},             # 賣場品名改成「超好用小工具」，前綴對不上
     "30": {"6cm黑框透片（請備註方框/圓框，沒寫將隨機出貨）": "眼鏡 - 6cm - 黑框透片（請備註方框或圓框）"},
     "54": {"小羊頭套+澎澎洋裝小羊配色 套裝優惠": "小羊頭套＋澎澎洋裝套裝優惠"},
@@ -139,13 +142,13 @@ def store_variants(pid, obj, old_rows):
     out = []
     product_name = obj.get("Cgdd_Product_Name") or ""
     for s in obj.get("Spec") or []:
-        spec = GIFT_RE.sub("", (s.get("Cgds_Spec") or "").strip())
+        spec = STATUS_RE.sub("", GIFT_RE.sub("", (s.get("Cgds_Spec") or "").strip())).strip()
         if build.DEFECT_RE.search(spec) or build.ADDON_RE.search(spec):
             continue
         # 供貨方式只認開頭的「現貨，／預購，」或雙規格的「相機顏色-現貨，」，
         # 不從名稱中間亂抓（例：「XX（預購款）」不該被當成預購）
         sm = re.match(r"(?:[^，,]*-)?(現貨|預購)", spec)
-        bare = re.sub(r"^(現貨|預購中?)\s*[，,]\s*", "", spec).strip()
+        bare = LEAD_RE.sub("", re.sub(r"^(現貨|預購中?)\s*[，,]\s*", "", spec).strip()).strip()
         name = alias.get(spec) or alias.get(bare)
         aliased = name is not None
         # 尾款／訂金這種付款用的規格不是款式，不上官網（主理人指定，2026-10-19）；
@@ -180,7 +183,9 @@ def store_variants(pid, obj, old_rows):
         sale = 0 if full else int(s.get("Cgds_SPrice") or 0)
         if not (sale or price):
             raise SkipProduct("#%s 的賣場規格「%s」沒有價格，請到賣場確認後再同步" % (pid, spec))
-        out.append((supply, name, sale or price, price, int(s.get("Inventory") or 0) > 0))
+        # 賣場寫「勿下單」（例：待補圖片勿下單）的款式，官網先當成買不到（2026-12-21）
+        orderable = int(s.get("Inventory") or 0) > 0 and "勿下單" not in (s.get("Cgds_Spec") or "")
+        out.append((supply, name, sale or price, price, orderable))
     if not out:
         raise SkipProduct("#%s 過濾掉瑕疵款與付款用規格（尾款／訂金）後沒有任何款式" % pid)
     names = [r[1] for r in out]

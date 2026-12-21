@@ -73,10 +73,10 @@
         },
         {
           "supply": "現貨",
-          "name": "醬糰棕鼠仔",
+          "name": "麻糬白鼠仔",
           "price": 550,
           "in_stock": false,
-          "image": "assets/images/products/variants/01_醬糰棕鼠仔.jpg"
+          "image": "assets/images/products/variants/01_麻糬白鼠仔.jpg"
         },
         {
           "supply": "現貨",
@@ -87,10 +87,10 @@
         },
         {
           "supply": "現貨",
-          "name": "麻糬白鼠仔",
+          "name": "醬糰棕鼠仔",
           "price": 550,
           "in_stock": false,
-          "image": "assets/images/products/variants/01_麻糬白鼠仔.jpg"
+          "image": "assets/images/products/variants/01_醬糰棕鼠仔.jpg"
         }
       ],
       "description": "呆萌療癒的小勞贖🐹連屁屁跟尾巴都超級可愛！手感軟軟的，加班回家捏一捏，壓力瞬間被吸走。麻糬白、黃豆米、芝麻灰、醬糰棕，四隻都在等一個家。帶一隻回去，開始替他打理生活、換裝拍照吧！",
@@ -108,7 +108,7 @@
       "original_price": 390,
       "on_sale": false,
       "sale_label": null,
-      "status": "available",
+      "status": "sold_out",
       "body_included": false,
       "image": "assets/images/products/02-knit-ear-hat.jpg",
       "gallery": [
@@ -121,11 +121,11 @@
           "supply": "預購",
           "name": "兔耳帽訂製色（需加Line確認後再下單）",
           "price": 390,
-          "in_stock": true,
+          "in_stock": false,
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "奶白色（圖片色）",
           "price": 390,
           "in_stock": false,
@@ -159,14 +159,14 @@
       ],
       "variants": [
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "粉藍天使睡衣（含小帽帽）",
           "price": 190,
           "in_stock": true,
           "image": "assets/images/products/variants/03_粉藍天使睡衣（含小帽帽）.jpg"
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "粉紅天使睡衣（含小帽帽）",
           "price": 190,
           "in_stock": true,
@@ -356,13 +356,6 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "深夜黑",
-          "price": 75,
-          "in_stock": true,
-          "image": "assets/images/products/variants/06_深夜黑.jpg"
-        },
-        {
-          "supply": "現貨",
           "name": "暖陽黃",
           "price": 75,
           "in_stock": true,
@@ -395,6 +388,13 @@
           "price": 75,
           "in_stock": true,
           "image": "assets/images/products/variants/06_晴空藍.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "深夜黑",
+          "price": 75,
+          "in_stock": true,
+          "image": "assets/images/products/variants/06_深夜黑.jpg"
         }
       ],
       "description": "轉圈圈吧！讓寶寶穿上最華麗的「甜點蛋糕」🍰雙層緹花層層堆疊的蓬蓬感，隨便搭件上衣都像在辦個人時裝秀。多種顏色任你選，成為櫃子裡最耀眼的小公主！",
@@ -423,11 +423,11 @@
       ],
       "variants": [
         {
-          "supply": "預購",
-          "name": "深棕",
+          "supply": "現貨",
+          "name": "黑",
           "price": 290,
           "in_stock": true,
-          "image": "assets/images/products/gallery/07-2609111346054542.jpg"
+          "image": "assets/images/products/variants/07_黑.jpg"
         },
         {
           "supply": "現貨",
@@ -438,10 +438,10 @@
         },
         {
           "supply": "現貨",
-          "name": "黑",
+          "name": "深棕",
           "price": 290,
           "in_stock": false,
-          "image": "assets/images/products/variants/07_黑.jpg"
+          "image": "assets/images/products/gallery/07-2609111346054542.jpg"
         }
       ],
       "description": "收到實體會被細緻程度驚豔到的娃寶包！材質好摸、做工精細，背帶長度還可以自己調整，斜背肩背都沒問題。價格稍高一些，但真的值得，真心推給在找包包的你。",
@@ -525,13 +525,6 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "小香風洋裝 - 長版紫",
-          "price": 130,
-          "in_stock": true,
-          "image": "assets/images/products/variants/09_小香風洋裝-長版紫.jpg"
-        },
-        {
-          "supply": "現貨",
           "name": "小香風洋裝 - 長版藍",
           "price": 130,
           "in_stock": true,
@@ -550,6 +543,13 @@
           "price": 120,
           "in_stock": true,
           "image": "assets/images/products/variants/09_小香風洋裝-短版棕.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "小香風洋裝 - 長版紫",
+          "price": 130,
+          "in_stock": false,
+          "image": "assets/images/products/variants/09_小香風洋裝-長版紫.jpg"
         }
       ],
       "description": "高質感粗花呢混織細閃，抓褶設計讓裙身自然蓬起，完美貼合寶寶圓圓的可愛身形。幫寶寶換上這身法式優雅，來一場質感滿分的午茶約會吧！",
@@ -592,15 +592,13 @@
       "id": "11",
       "name": "率性牛仔吊帶褲",
       "category": "bottom",
-      "tags": [
-        "特價"
-      ],
-      "price": 120,
+      "tags": [],
+      "price": 130,
       "price_max": null,
       "original_price": 130,
-      "on_sale": true,
+      "on_sale": false,
       "sale_label": null,
-      "status": "available",
+      "status": "sold_out",
       "body_included": false,
       "image": "assets/images/products/11-denim-overalls.jpg",
       "gallery": [
@@ -614,8 +612,8 @@
         {
           "supply": "現貨",
           "name": "淺藍",
-          "price": 120,
-          "in_stock": true,
+          "price": 130,
+          "in_stock": false,
           "image": "assets/images/products/variants/11_淺藍.jpg"
         }
       ],
@@ -994,17 +992,17 @@
         },
         {
           "supply": "現貨",
+          "name": "棒棒糖 - 橘紅白",
+          "price": 30,
+          "in_stock": true,
+          "image": "assets/images/products/variants/20_棒棒糖-橘紅白.jpg"
+        },
+        {
+          "supply": "現貨",
           "name": "棒棒糖 - 橘黃白",
           "price": 30,
           "in_stock": true,
           "image": "assets/images/products/variants/20_棒棒糖-橘黃白.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "鼠鼠棒棒糖 - 草莓紅",
-          "price": 25,
-          "in_stock": true,
-          "image": "assets/images/products/variants/20_鼠鼠棒棒糖-草莓紅.jpg"
         },
         {
           "supply": "現貨",
@@ -1019,27 +1017,6 @@
           "price": 25,
           "in_stock": true,
           "image": "assets/images/products/variants/20_鼠鼠棒棒糖-鳳梨黃.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "鼠鼠棒棒糖 - 蘇打藍",
-          "price": 25,
-          "in_stock": true,
-          "image": "assets/images/products/variants/20_鼠鼠棒棒糖-蘇打藍.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "棒棒糖 - 橘紅白",
-          "price": 30,
-          "in_stock": true,
-          "image": "assets/images/products/variants/20_棒棒糖-橘紅白.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "招財金元寶（含黃色蠟繩）",
-          "price": 30,
-          "in_stock": true,
-          "image": "assets/images/products/variants/20_招財金元寶（含黃色蠟繩）.jpg"
         },
         {
           "supply": "現貨",
@@ -1078,13 +1055,6 @@
         },
         {
           "supply": "現貨",
-          "name": "鼠鼠棒棒糖 - 蜜桃粉",
-          "price": 25,
-          "in_stock": false,
-          "image": "assets/images/products/variants/20_鼠鼠棒棒糖-蜜桃粉.jpg"
-        },
-        {
-          "supply": "現貨",
           "name": "【韓國直送】棒棒冰 - 粉紅",
           "price": 15,
           "in_stock": false,
@@ -1096,6 +1066,34 @@
           "price": 15,
           "in_stock": false,
           "image": "assets/images/products/variants/20_【韓國直送】棒棒冰-橘.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "鼠鼠棒棒糖 - 草莓紅",
+          "price": 25,
+          "in_stock": false,
+          "image": "assets/images/products/variants/20_鼠鼠棒棒糖-草莓紅.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "鼠鼠棒棒糖 - 蜜桃粉",
+          "price": 25,
+          "in_stock": false,
+          "image": "assets/images/products/variants/20_鼠鼠棒棒糖-蜜桃粉.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "鼠鼠棒棒糖 - 蘇打藍",
+          "price": 25,
+          "in_stock": false,
+          "image": "assets/images/products/variants/20_鼠鼠棒棒糖-蘇打藍.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "招財金元寶（含黃色蠟繩）",
+          "price": 30,
+          "in_stock": false,
+          "image": "assets/images/products/variants/20_招財金元寶（含黃色蠟繩）.jpg"
         },
         {
           "supply": "現貨",
@@ -1145,7 +1143,7 @@
       ],
       "variants": [
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "細閃燈芯絨斗篷",
           "price": 180,
           "in_stock": true,
@@ -1225,18 +1223,18 @@
       ],
       "variants": [
         {
-          "supply": "預購",
-          "name": "紅格紋",
-          "price": 65,
-          "in_stock": true,
-          "image": "assets/images/products/variants/23_紅格紋.jpg"
-        },
-        {
           "supply": "現貨",
           "name": "棕（配米白色脖圍）",
           "price": 65,
           "in_stock": true,
           "image": "assets/images/products/variants/23_棕（配米白色脖圍）.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "紅格紋",
+          "price": 65,
+          "in_stock": true,
+          "image": "assets/images/products/variants/23_紅格紋.jpg"
         },
         {
           "supply": "現貨",
@@ -1529,18 +1527,18 @@
       ],
       "variants": [
         {
-          "supply": "預購",
-          "name": "墨鏡 - 4.5cm - 黑框灰片",
-          "price": 35,
-          "in_stock": true,
-          "image": "assets/images/products/variants/29_墨鏡-4.5cm-黑框灰片.jpg"
-        },
-        {
           "supply": "現貨",
           "name": "眼鏡 - 4.5cm - 透棕框",
           "price": 30,
           "in_stock": true,
           "image": "assets/images/products/variants/29_眼鏡-4.5cm-透棕框.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "墨鏡 - 4.5cm - 黑框灰片",
+          "price": 35,
+          "in_stock": true,
+          "image": "assets/images/products/variants/29_墨鏡-4.5cm-黑框灰片.jpg"
         },
         {
           "supply": "現貨",
@@ -1569,13 +1567,6 @@
           "price": 35,
           "in_stock": true,
           "image": "assets/images/products/variants/29_眼鏡-4.5cm-黑框藍片.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "眼鏡 - 4.5cm - 黑框茶片",
-          "price": 35,
-          "in_stock": true,
-          "image": "assets/images/products/variants/29_眼鏡-4.5cm-黑框茶片.jpg"
         },
         {
           "supply": "現貨",
@@ -1613,11 +1604,18 @@
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "眼鏡 - 4.5cm - 豹紋框透片",
           "price": 35,
           "in_stock": true,
           "image": "assets/images/products/gallery/29-2612011459892274.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "眼鏡 - 4.5cm - 黑框茶片",
+          "price": 35,
+          "in_stock": false,
+          "image": "assets/images/products/variants/29_眼鏡-4.5cm-黑框茶片.jpg"
         }
       ],
       "description": "眼鏡一戴，氣場立刻不一樣！文青風、酷酷風、時尚感，來 PluPlu Land 就 zenzen逮就補。十多款框型鏡片任你配，幫小傢伙打造專屬穿搭。",
@@ -1682,13 +1680,6 @@
           "image": "assets/images/products/30-glasses-6cm.jpg"
         },
         {
-          "supply": "預購",
-          "name": "眼鏡 - 6cm - 漸層粉綠",
-          "price": 40,
-          "in_stock": true,
-          "image": "assets/images/products/variants/30_眼鏡-6cm-漸層粉綠.jpg"
-        },
-        {
           "supply": "現貨",
           "name": "眼鏡 - 6cm - 透框粉橘",
           "price": 40,
@@ -1725,6 +1716,13 @@
         },
         {
           "supply": "現貨",
+          "name": "眼鏡 - 6cm - 黑框透片（請備註方框或圓框）",
+          "price": 40,
+          "in_stock": true,
+          "image": "assets/images/products/variants/30_眼鏡-6cm-黑框透片（請備註方框或圓框）.jpg"
+        },
+        {
+          "supply": "現貨",
           "name": "護目鏡 - 6cm - 透明",
           "price": 60,
           "in_stock": true,
@@ -1738,25 +1736,11 @@
           "image": "assets/images/products/variants/30_貓眼造型墨鏡-6cm-白框黑片.jpg"
         },
         {
-          "supply": "現貨",
-          "name": "眼鏡 - 6cm - 黑框透片（請備註方框或圓框）",
+          "supply": "預購",
+          "name": "眼鏡 - 6cm - 漸層粉綠",
           "price": 40,
-          "in_stock": true,
-          "image": "assets/images/products/variants/30_眼鏡-6cm-黑框透片（請備註方框或圓框）.jpg"
-        },
-        {
-          "supply": "預購",
-          "name": "眼鏡 - 6cm - 透框茶片",
-          "price": 45,
-          "in_stock": true,
-          "image": "assets/images/products/variants/30_眼鏡-6cm-透框茶片.jpg"
-        },
-        {
-          "supply": "預購",
-          "name": "眼鏡 - 6cm - 粉框粉片",
-          "price": 45,
-          "in_stock": true,
-          "image": "assets/images/products/variants/30_眼鏡-6cm-粉框粉片.jpg"
+          "in_stock": false,
+          "image": "assets/images/products/variants/30_眼鏡-6cm-漸層粉綠.jpg"
         },
         {
           "supply": "現貨",
@@ -1771,6 +1755,20 @@
           "price": 40,
           "in_stock": false,
           "image": "assets/images/products/variants/30_眼鏡-6cm-透棕框.jpg"
+        },
+        {
+          "supply": "預購",
+          "name": "眼鏡 - 6cm - 透框茶片",
+          "price": 45,
+          "in_stock": false,
+          "image": "assets/images/products/variants/30_眼鏡-6cm-透框茶片.jpg"
+        },
+        {
+          "supply": "預購",
+          "name": "眼鏡 - 6cm - 粉框粉片",
+          "price": 45,
+          "in_stock": false,
+          "image": "assets/images/products/variants/30_眼鏡-6cm-粉框粉片.jpg"
         }
       ],
       "description": "大頭寶寶專屬的時尚配件！漸層、透框、貓眼造型通通有，戴上眼鏡的瞬間，氣質直接升級。十多款任你挑，總有一副是你家寶寶的命定款。",
@@ -1812,38 +1810,17 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "草莓白粉",
+          "name": "柑仔白橘",
           "price": 50,
           "in_stock": true,
-          "image": "assets/images/products/variants/31_草莓白粉.jpg"
+          "image": "assets/images/products/variants/31_柑仔白橘.jpg"
         },
         {
           "supply": "現貨",
-          "name": "蝴蝶結白藍",
+          "name": "櫻桃黃粉",
           "price": 50,
           "in_stock": true,
-          "image": "assets/images/products/variants/31_蝴蝶結白藍.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "小花粉藍",
-          "price": 50,
-          "in_stock": true,
-          "image": "assets/images/products/variants/31_小花粉藍.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "小花黃粉",
-          "price": 50,
-          "in_stock": true,
-          "image": "assets/images/products/variants/31_小花黃粉.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "蝴蝶結黃紫",
-          "price": 50,
-          "in_stock": true,
-          "image": "assets/images/products/variants/31_蝴蝶結黃紫.jpg"
+          "image": "assets/images/products/variants/31_櫻桃黃粉.jpg"
         },
         {
           "supply": "現貨",
@@ -1854,31 +1831,52 @@
         },
         {
           "supply": "現貨",
-          "name": "櫻桃黃粉",
+          "name": "蝴蝶結黃紫",
           "price": 50,
           "in_stock": true,
-          "image": "assets/images/products/variants/31_櫻桃黃粉.jpg"
-        },
-        {
-          "supply": "預購",
-          "name": "柑仔白橘",
-          "price": 50,
-          "in_stock": true,
-          "image": "assets/images/products/variants/31_柑仔白橘.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "櫻桃藍紅",
-          "price": 50,
-          "in_stock": false,
-          "image": "assets/images/products/variants/31_櫻桃藍紅.jpg"
+          "image": "assets/images/products/variants/31_蝴蝶結黃紫.jpg"
         },
         {
           "supply": "現貨",
           "name": "櫻桃藍白",
           "price": 50,
-          "in_stock": false,
+          "in_stock": true,
           "image": "assets/images/products/variants/31_櫻桃藍白.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "小花黃粉",
+          "price": 50,
+          "in_stock": true,
+          "image": "assets/images/products/variants/31_小花黃粉.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "櫻桃藍紅",
+          "price": 50,
+          "in_stock": true,
+          "image": "assets/images/products/variants/31_櫻桃藍紅.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "小花粉藍",
+          "price": 50,
+          "in_stock": true,
+          "image": "assets/images/products/variants/31_小花粉藍.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "蝴蝶結白藍",
+          "price": 50,
+          "in_stock": true,
+          "image": "assets/images/products/variants/31_蝴蝶結白藍.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "草莓白粉",
+          "price": 50,
+          "in_stock": true,
+          "image": "assets/images/products/variants/31_草莓白粉.jpg"
         },
         {
           "supply": "現貨",
@@ -1912,9 +1910,9 @@
       "tags": [
         "織女手工系列"
       ],
-      "price": 330,
-      "price_max": 370,
-      "original_price": 330,
+      "price": 350,
+      "price_max": 420,
+      "original_price": 350,
       "on_sale": false,
       "sale_label": null,
       "status": "available",
@@ -1938,51 +1936,51 @@
         {
           "supply": "預購",
           "name": "金旗頭（中分彈力繩款）",
-          "price": 340,
+          "price": 350,
           "in_stock": true,
-          "image": "assets/images/products/gallery/32-2606111210325434.jpg"
+          "image": null
+        },
+        {
+          "supply": "預購",
+          "name": "皇帝帽（彈力繩款）",
+          "price": 350,
+          "in_stock": true,
+          "image": "assets/images/products/variants/32_皇帝帽（彈力繩款）.jpg"
+        },
+        {
+          "supply": "預購",
+          "name": "莞貴人縹色玉纖纖",
+          "price": 420,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "預購",
+          "name": "莞嬪嬛嬛最得朕心",
+          "price": 390,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "預購",
+          "name": "瑛貴人三阿哥退下",
+          "price": 380,
+          "in_stock": true,
+          "image": null
         },
         {
           "supply": "預購",
           "name": "粉旗頭（中分彈力繩款）",
           "price": 330,
-          "in_stock": true,
+          "in_stock": false,
           "image": "assets/images/products/variants/32_粉旗頭（中分彈力繩款）.jpg"
         },
         {
           "supply": "預購",
           "name": "紫旗頭（中分彈力繩款）",
           "price": 330,
-          "in_stock": true,
+          "in_stock": false,
           "image": "assets/images/products/variants/32_紫旗頭（中分彈力繩款）.jpg"
-        },
-        {
-          "supply": "預購",
-          "name": "莞嬪嬛嬛最得朕心",
-          "price": 370,
-          "in_stock": true,
-          "image": "assets/images/products/gallery/32-2611121432920970.jpg"
-        },
-        {
-          "supply": "預購",
-          "name": "瑛貴人三阿哥退下",
-          "price": 360,
-          "in_stock": true,
-          "image": "assets/images/products/gallery/32-2611191443021966.jpg"
-        },
-        {
-          "supply": "預購",
-          "name": "皇帝帽（彈力繩款）",
-          "price": 320,
-          "in_stock": false,
-          "image": "assets/images/products/variants/32_皇帝帽（彈力繩款）.jpg"
-        },
-        {
-          "supply": "預購",
-          "name": "莞貴人縹色玉纖纖",
-          "price": 390,
-          "in_stock": false,
-          "image": "assets/images/products/gallery/32-2611121432920862.jpg"
         }
       ],
       "description": "精緻中不失可愛，還保有手作的溫暖～金旗頭、粉旗頭、紫旗頭、皇帝帽通通有，追劇時讓寶寶戴著陪你一起看，快來打造你的鼠鼠後宮！新款全面改為彈力繩設計，戴上、取下都更方便；綁帶款只剩金旗頭最後現貨，售完不補。",
@@ -1993,15 +1991,14 @@
       "name": "南瓜套裝萬聖節戰袍",
       "category": "set",
       "tags": [
-        "特價",
         "節慶限定"
       ],
-      "price": 180,
+      "price": 200,
       "price_max": null,
       "original_price": 200,
-      "on_sale": true,
+      "on_sale": false,
       "sale_label": null,
-      "status": "available",
+      "status": "sold_out",
       "body_included": false,
       "image": "assets/images/products/33-halloween-pumpkin-bag.jpg",
       "gallery": [
@@ -2012,10 +2009,10 @@
       ],
       "variants": [
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "南瓜套裝",
-          "price": 180,
-          "in_stock": true,
+          "price": 200,
+          "in_stock": false,
           "image": "assets/images/products/33-halloween-pumpkin-bag.jpg"
         }
       ],
@@ -2071,7 +2068,7 @@
         "assets/images/products/variants/35_長版（售完不補）.jpg",
         "assets/images/products/gallery/35-2608281325451121.jpg",
         "assets/images/products/variants/35_野餐藤編提籃.jpg",
-        "assets/images/products/variants/35_蝴蝶結（請於訂單備註款式A~I）.jpg"
+        "assets/images/products/variants/35_蝴蝶結+別針（需自行黏，請備註款式A~I）.jpg"
       ],
       "variants": [
         {
@@ -2090,10 +2087,10 @@
         },
         {
           "supply": "現貨",
-          "name": "蝴蝶結（請於訂單備註款式A~I）",
+          "name": "蝴蝶結+別針（需自行黏，請備註款式A~I）",
           "price": 15,
           "in_stock": true,
-          "image": "assets/images/products/variants/35_蝴蝶結（請於訂單備註款式A~I）.jpg"
+          "image": "assets/images/products/variants/35_蝴蝶結+別針（需自行黏，請備註款式A~I）.jpg"
         },
         {
           "supply": "現貨",
@@ -2175,13 +2172,6 @@
         },
         {
           "supply": "現貨",
-          "name": "灰底白滾邊",
-          "price": 100,
-          "in_stock": true,
-          "image": "assets/images/products/variants/37_灰底白滾邊.jpg"
-        },
-        {
-          "supply": "現貨",
           "name": "細條紋藍白",
           "price": 100,
           "in_stock": true,
@@ -2207,6 +2197,13 @@
           "price": 100,
           "in_stock": false,
           "image": "assets/images/products/variants/37_麻花米.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "灰底白滾邊",
+          "price": 100,
+          "in_stock": false,
+          "image": "assets/images/products/variants/37_灰底白滾邊.jpg"
         }
       ],
       "description": "針織毛衣一穿上，可愛度整個大飆升！可文青可活潑，彈性每麥，很多10cm的寶寶都穿得下。快來找一件跟寶寶的親子裝吧！",
@@ -2318,17 +2315,17 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "栗棕色",
-          "price": 30,
-          "in_stock": true,
-          "image": "assets/images/products/variants/40_栗棕色.jpg"
-        },
-        {
-          "supply": "現貨",
           "name": "米白色",
           "price": 30,
           "in_stock": true,
           "image": "assets/images/products/variants/40_米白色.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "栗棕色",
+          "price": 30,
+          "in_stock": true,
+          "image": "assets/images/products/variants/40_栗棕色.jpg"
         }
       ],
       "description": "無敵親膚的毛毛，時尚跟保暖兼具的第一名單品！米白、栗棕兩色都好搭，冬天幫寶寶圍上，暖度和萌度一次到位。",
@@ -2348,11 +2345,7 @@
       "body_included": false,
       "image": "assets/images/products/41-raincoat.jpg",
       "gallery": [
-        "assets/images/products/41-raincoat.jpg",
-        "assets/images/products/gallery/41-2605071160044884.jpg",
-        "assets/images/products/gallery/41-2605071160046323.jpg",
-        "assets/images/products/gallery/41-2605071160046285.jpg",
-        "assets/images/products/gallery/41-2605071160046108.jpg"
+        "assets/images/products/41-raincoat.jpg"
       ],
       "variants": [
         {
@@ -2435,10 +2428,10 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "栗子棕",
+          "name": "莓果紅",
           "price": 70,
           "in_stock": true,
-          "image": "assets/images/products/variants/43_栗子棕.jpg"
+          "image": "assets/images/products/variants/43_莓果紅.jpg"
         },
         {
           "supply": "現貨",
@@ -2449,10 +2442,10 @@
         },
         {
           "supply": "現貨",
-          "name": "莓果紅",
+          "name": "栗子棕",
           "price": 70,
           "in_stock": true,
-          "image": "assets/images/products/variants/43_莓果紅.jpg"
+          "image": "assets/images/products/variants/43_栗子棕.jpg"
         }
       ],
       "description": "英倫風斗篷加上無敵親膚的毛毛，質感和暖度都在線！莓果紅、森林綠、栗子棕三色，買兩件就變成對娃情侶衣，閨蜜裝也超可以。",
@@ -2604,6 +2597,13 @@
       "variants": [
         {
           "supply": "現貨",
+          "name": "茉莉白",
+          "price": 160,
+          "in_stock": true,
+          "image": "assets/images/products/gallery/48-2608261323054364.jpg"
+        },
+        {
+          "supply": "現貨",
           "name": "丁香紫",
           "price": 160,
           "in_stock": true,
@@ -2615,13 +2615,6 @@
           "price": 160,
           "in_stock": true,
           "image": "assets/images/products/gallery/48-2608261323054292.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "茉莉白",
-          "price": 160,
-          "in_stock": true,
-          "image": "assets/images/products/gallery/48-2608261323054364.jpg"
         },
         {
           "supply": "現貨",
@@ -2651,13 +2644,13 @@
         "assets/images/products/49-striped-tee.jpg",
         "assets/images/products/gallery/49-2608101298752934.jpg",
         "assets/images/products/gallery/49-2608121301498500.jpg",
+        "assets/images/products/variants/49_灰白.jpg",
+        "assets/images/products/variants/49_綠白.jpg",
         "assets/images/products/variants/49_紅白.jpg",
         "assets/images/products/variants/49_深藍白.jpg",
         "assets/images/products/variants/49_黑白.jpg",
         "assets/images/products/variants/49_棕白.jpg",
-        "assets/images/products/variants/49_淺藍白.jpg",
-        "assets/images/products/variants/49_灰白.jpg",
-        "assets/images/products/variants/49_綠白.jpg"
+        "assets/images/products/variants/49_淺藍白.jpg"
       ],
       "variants": [
         {
@@ -2739,10 +2732,17 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "粉紅色",
+          "name": "藍色",
           "price": 190,
           "in_stock": true,
-          "image": "assets/images/products/variants/50_粉紅色.jpg"
+          "image": "assets/images/products/50-plaid-bow-dress.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "黃色",
+          "price": 190,
+          "in_stock": true,
+          "image": "assets/images/products/variants/50_黃色.jpg"
         },
         {
           "supply": "現貨",
@@ -2760,17 +2760,10 @@
         },
         {
           "supply": "現貨",
-          "name": "藍色",
+          "name": "粉紅色",
           "price": 190,
-          "in_stock": true,
-          "image": "assets/images/products/50-plaid-bow-dress.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "黃色",
-          "price": 190,
-          "in_stock": true,
-          "image": "assets/images/products/variants/50_黃色.jpg"
+          "in_stock": false,
+          "image": "assets/images/products/variants/50_粉紅色.jpg"
         }
       ],
       "description": "會讓人忍不住一直拍照的一件！格紋澎澎裙襬配上大大的蝴蝶結，每個角度都可愛到犯規。頭上的蝴蝶結髮飾是同材質，整套感滿分。藍、黃、粉紅、紫、綠五色，快幫小寶貝換上！",
@@ -2953,21 +2946,21 @@
       ],
       "variants": [
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "溫馴小羊頭套",
           "price": 180,
           "in_stock": true,
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "澎澎洋裝 - 小羊配色",
           "price": 300,
           "in_stock": true,
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "小羊頭套＋澎澎洋裝套裝優惠",
           "price": 450,
           "in_stock": true,
@@ -3002,7 +2995,7 @@
       ],
       "variants": [
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "范特西紅",
           "price": 120,
           "in_stock": true,
@@ -3016,7 +3009,7 @@
           "image": "assets/images/products/variants/55_芥末黃.jpg"
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "街頭灰",
           "price": 120,
           "in_stock": true,
@@ -3055,13 +3048,6 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "藍",
-          "price": 50,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
           "name": "粉",
           "price": 50,
           "in_stock": true,
@@ -3072,6 +3058,13 @@
           "name": "黃",
           "price": 50,
           "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "藍",
+          "price": 70,
+          "in_stock": false,
           "image": null
         }
       ],
@@ -3102,7 +3095,21 @@
       "variants": [
         {
           "supply": "現貨",
+          "name": "黑相機・黑色蠟繩",
+          "price": 120,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
           "name": "黑相機・淺棕蠟繩",
+          "price": 120,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "黑相機・深咖蠟繩",
           "price": 120,
           "in_stock": true,
           "image": null
@@ -3139,20 +3146,6 @@
           "supply": "現貨",
           "name": "棕相機・蠟繩隨機出貨",
           "price": 150,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
-          "name": "黑相機・深咖蠟繩",
-          "price": 120,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
-          "name": "黑相機・黑色蠟繩",
-          "price": 120,
           "in_stock": true,
           "image": null
         }
@@ -3312,7 +3305,7 @@
       "original_price": 490,
       "on_sale": false,
       "sale_label": null,
-      "status": "available",
+      "status": "sold_out",
       "body_included": false,
       "image": "assets/images/products/61-bee-set.jpg",
       "gallery": [
@@ -3320,14 +3313,21 @@
       ],
       "variants": [
         {
-          "supply": "預購",
+          "supply": "現貨",
+          "name": "洋裝款",
+          "price": 490,
+          "in_stock": false,
+          "image": null
+        },
+        {
+          "supply": "現貨",
           "name": "蜜蜂套裝",
           "price": 490,
-          "in_stock": true,
+          "in_stock": false,
           "image": null
         }
       ],
-      "description": "嗡嗡嗡，花園裡最忙碌的小可愛報到！織女一針一針鉤出的小胖蜂裝，戴上觸角帽帽、套上黃棕條紋蜂蜂衣，寶寶立刻圓滾滾出門採蜜。手工訂製慢工出細活，值得等待。",
+      "description": "嗡嗡嗡，花園裡最忙碌的小可愛報到！織女一針一針鉤出的小胖蜂裝，戴上觸角帽帽、套上黃棕條紋蜂蜂衣，寶寶立刻圓滾滾出門採蜜。套裝款之外還有甜甜的洋裝款可以選。手工訂製慢工出細活，值得等待。",
       "reminder": "每套隨貨贈送收納盒＆小毛梳。"
     },
     {
@@ -3414,13 +3414,6 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "奶白",
-          "price": 80,
-          "in_stock": true,
-          "image": "assets/images/products/variants/63_奶白.jpg"
-        },
-        {
-          "supply": "現貨",
           "name": "粉紅",
           "price": 80,
           "in_stock": true,
@@ -3446,6 +3439,13 @@
           "price": 80,
           "in_stock": true,
           "image": "assets/images/products/variants/63_緋紅.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "奶白",
+          "price": 90,
+          "in_stock": false,
+          "image": "assets/images/products/variants/63_奶白.jpg"
         },
         {
           "supply": "現貨",
@@ -3482,7 +3482,7 @@
       ],
       "variants": [
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "三角頭巾 - 奶白",
           "price": 140,
           "in_stock": true,
@@ -3496,14 +3496,14 @@
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "三角頭巾 - 粉紫",
           "price": 140,
           "in_stock": true,
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "三角頭巾 - 芥綠",
           "price": 140,
           "in_stock": true,
@@ -3548,7 +3548,14 @@
         "assets/images/products/gallery/66-2612141478432128.jpg",
         "assets/images/products/gallery/66-2612141478432392.jpg",
         "assets/images/products/gallery/66-2612141478434069.jpg",
-        "assets/images/products/gallery/66-2612141478434112.jpg"
+        "assets/images/products/gallery/66-2612141478434112.jpg",
+        "assets/images/products/gallery/66-2612181484781289.jpg",
+        "assets/images/products/gallery/66-2612181484782259.jpg",
+        "assets/images/products/gallery/66-2612181484783000.jpg",
+        "assets/images/products/gallery/66-2612181484783523.jpg",
+        "assets/images/products/gallery/66-2612181484783780.jpg",
+        "assets/images/products/gallery/66-2612181484784862.jpg",
+        "assets/images/products/gallery/66-2612181484785208.jpg"
       ],
       "variants": [
         {
@@ -3609,9 +3616,58 @@
         },
         {
           "supply": "現貨",
-          "name": "銀月丁香 - 裙裝",
+          "name": "朱閣絳紗 - 裙裝",
           "price": 620,
           "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "桃之夭夭 - 裙裝",
+          "price": 620,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "青宮御苑 - 褲裝",
+          "price": 620,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "暮霧煙紫 - 褲裝",
+          "price": 620,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "金閣粉黛 - 裙裝",
+          "price": 620,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "翡翠白玉 - 裙裝",
+          "price": 620,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "金殿墨錦 - 裙裝",
+          "price": 620,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "銀月丁香 - 裙裝",
+          "price": 620,
+          "in_stock": false,
           "image": null
         }
       ],
@@ -3743,14 +3799,14 @@
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "收納盒（不含小毛梳）",
           "price": 50,
           "in_stock": true,
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "收納盒（含小毛梳）",
           "price": 60,
           "in_stock": true,
@@ -3780,8 +3836,9 @@
         "assets/images/products/gallery/70-2611121432983338.jpg",
         "assets/images/products/gallery/70-2610141390992428.jpg",
         "assets/images/products/gallery/70-2610141390992415.jpg",
-        "assets/images/products/gallery/70-2610141390992435.jpg",
         "assets/images/products/gallery/70-2610141390992434.jpg",
+        "assets/images/products/gallery/70-2612191485961609.jpg",
+        "assets/images/products/gallery/70-2612191485961668.jpg",
         "assets/images/products/gallery/70-2611121432912821.jpg",
         "assets/images/products/gallery/70-2611121432900401.jpg",
         "assets/images/products/gallery/70-2611121432900318.jpg",
@@ -3800,14 +3857,7 @@
           "image": null
         },
         {
-          "supply": "現貨",
-          "name": "莞貴人縹色玉纖纖",
-          "price": 890,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
+          "supply": "預購",
           "name": "莞嬪嬛嬛最得朕心",
           "price": 890,
           "in_stock": true,
@@ -3829,7 +3879,7 @@
         },
         {
           "supply": "現貨",
-          "name": "熹貴妃讓我覺得5B2C",
+          "name": "浣碧又著粉鞋未免俗氣",
           "price": 890,
           "in_stock": true,
           "image": null
@@ -3843,14 +3893,35 @@
         },
         {
           "supply": "現貨",
-          "name": "刀鋒寶貝是我生性就不愛笑",
+          "name": "水光浮荷影",
+          "price": 890,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "預購",
+          "name": "莞貴人縹色玉纖纖",
           "price": 890,
           "in_stock": false,
           "image": null
         },
         {
           "supply": "現貨",
-          "name": "浣碧又著粉鞋未免俗氣",
+          "name": "刀鋒寶貝是我生性就不愛笑",
+          "price": 890,
+          "in_stock": false,
+          "image": null
+        },
+        {
+          "supply": "預購",
+          "name": "熹貴妃讓我覺得5B2C",
+          "price": 890,
+          "in_stock": false,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "粉色嬌嫩",
           "price": 890,
           "in_stock": false,
           "image": null
@@ -3879,17 +3950,17 @@
       "variants": [
         {
           "supply": "現貨",
+          "name": "粉",
+          "price": 155,
+          "in_stock": true,
+          "image": "assets/images/products/71-linen-dress.jpg"
+        },
+        {
+          "supply": "現貨",
           "name": "藍",
           "price": 155,
           "in_stock": true,
           "image": "assets/images/products/gallery/71-2610171395206939.jpg"
-        },
-        {
-          "supply": "現貨",
-          "name": "粉",
-          "price": 155,
-          "in_stock": false,
-          "image": "assets/images/products/71-linen-dress.jpg"
         }
       ],
       "description": "這也太有氣質了吧！清新的亞麻質感，配上可愛的白色圓領與微澎裙襬，簡簡單單就能穿出甜美又俏皮的小淑女風格。不需要太多裝飾，日常穿搭或幫寶寶拍美照都超吸睛。粉、藍兩色任選。",
@@ -3919,20 +3990,6 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "粉",
-          "price": 470,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
-          "name": "綠",
-          "price": 470,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
           "name": "粉橘",
           "price": 470,
           "in_stock": true,
@@ -3941,6 +3998,20 @@
         {
           "supply": "現貨",
           "name": "藍",
+          "price": 470,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "粉",
+          "price": 470,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "綠",
           "price": 470,
           "in_stock": true,
           "image": null
@@ -3968,7 +4039,7 @@
       "original_price": 160,
       "on_sale": false,
       "sale_label": null,
-      "status": "available",
+      "status": "sold_out",
       "body_included": false,
       "image": "assets/images/products/73-pearl-earring-headscarf.jpg",
       "gallery": [
@@ -3983,7 +4054,7 @@
           "supply": "預購",
           "name": "戴著珍珠耳環的小鼠頭巾",
           "price": 160,
-          "in_stock": true,
+          "in_stock": false,
           "image": null
         }
       ],
@@ -4044,27 +4115,6 @@
       "variants": [
         {
           "supply": "現貨",
-          "name": "黃蝶",
-          "price": 60,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "預購",
-          "name": "白蝶",
-          "price": 60,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
-          "name": "紫蝶（售完不補）",
-          "price": 60,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
           "name": "粉蝶",
           "price": 60,
           "in_stock": true,
@@ -4075,6 +4125,27 @@
           "name": "藍蝶",
           "price": 60,
           "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "黃蝶",
+          "price": 60,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "白蝶",
+          "price": 60,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
+          "name": "紫蝶（售完不補）",
+          "price": 60,
+          "in_stock": false,
           "image": null
         }
       ],
@@ -4123,7 +4194,7 @@
       "original_price": 580,
       "on_sale": false,
       "sale_label": null,
-      "status": "available",
+      "status": "sold_out",
       "body_included": false,
       "image": "assets/images/products/77-christmas-elf-set.jpg",
       "gallery": [
@@ -4139,14 +4210,14 @@
           "supply": "現貨",
           "name": "洋裝款",
           "price": 580,
-          "in_stock": true,
+          "in_stock": false,
           "image": null
         },
         {
           "supply": "現貨",
           "name": "褲裝款",
           "price": 580,
-          "in_stock": true,
+          "in_stock": false,
           "image": null
         }
       ],
@@ -4233,6 +4304,13 @@
       "variants": [
         {
           "supply": "現貨",
+          "name": "全白褲裝",
+          "price": 500,
+          "in_stock": true,
+          "image": null
+        },
+        {
+          "supply": "現貨",
           "name": "湖水綠褲裝",
           "price": 500,
           "in_stock": true,
@@ -4254,21 +4332,14 @@
         },
         {
           "supply": "現貨",
-          "name": "全白褲裝",
-          "price": 500,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
-          "name": "淺藍褲裝",
+          "name": "酒紅褲裝",
           "price": 500,
           "in_stock": false,
           "image": null
         },
         {
           "supply": "現貨",
-          "name": "酒紅褲裝",
+          "name": "淺藍褲裝",
           "price": 500,
           "in_stock": false,
           "image": null
@@ -4389,7 +4460,7 @@
       "original_price": 420,
       "on_sale": false,
       "sale_label": null,
-      "status": "available",
+      "status": "sold_out",
       "body_included": false,
       "image": "assets/images/products/82-van-gogh-bandage.jpg",
       "gallery": [
@@ -4401,7 +4472,7 @@
           "supply": "預購",
           "name": "綁繃帶的梵谷小鼠",
           "price": 420,
-          "in_stock": true,
+          "in_stock": false,
           "image": null
         }
       ],
@@ -4437,62 +4508,32 @@
           "name": "蝶豆花冰茶（無金屬扣）",
           "price": 240,
           "in_stock": true,
-          "image": null
+          "image": "assets/images/products/gallery/83-2612121475781374.jpg"
+        },
+        {
+          "supply": "現貨",
+          "name": "海鹽奶蓋（無金屬扣）",
+          "price": 240,
+          "in_stock": true,
+          "image": "assets/images/products/gallery/83-2612121475781408.jpg"
         },
         {
           "supply": "現貨",
           "name": "檸檬蘇打（無金屬扣）",
           "price": 240,
           "in_stock": true,
-          "image": null
+          "image": "assets/images/products/gallery/83-2612121475781949.jpg"
         },
         {
           "supply": "現貨",
           "name": "葡萄果昔（無金屬扣）",
           "price": 240,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "現貨",
-          "name": "海鹽奶蓋（無金屬扣）",
-          "price": 240,
           "in_stock": false,
-          "image": null
+          "image": "assets/images/products/gallery/83-2612121475781915.jpg"
         }
       ],
       "description": "帶寶寶出門兜風的專屬座駕！織女手工鉤織的網袋，透氣又好裝，寶寶坐進去探出頭看風景超可愛。蝶豆花冰茶、檸檬蘇打、葡萄果昔、海鹽奶蓋四種飲料系配色，光看名字就好清爽。",
       "reminder": "網袋不含金屬扣環，需要掛在包包上的話請自行另購扣環搭配。純手工製作，尺寸或縫線難免有些微差異，這也是手作獨一無二的溫度，追求完美的朋友下單前請先斟酌。"
-    },
-    {
-      "id": "84",
-      "name": "【織女手工系列】小胖蜂套裝🐝 - 洋裝款",
-      "category": "set",
-      "tags": [
-        "織女手工系列"
-      ],
-      "price": 490,
-      "price_max": null,
-      "original_price": 490,
-      "on_sale": false,
-      "sale_label": null,
-      "status": "available",
-      "body_included": false,
-      "image": "assets/images/products/coming-soon-photo.svg",
-      "gallery": [
-        "assets/images/products/coming-soon-photo.svg"
-      ],
-      "variants": [
-        {
-          "supply": "現貨",
-          "name": "洋裝款",
-          "price": 490,
-          "in_stock": true,
-          "image": null
-        }
-      ],
-      "description": "小胖蜂家族多了洋裝款！織女一針一針鉤出黃棕條紋的蜂蜂洋裝，再戴上觸角帽帽，寶寶立刻變身花園裡最甜的小蜜蜂。實拍照片準備中，敬請期待！",
-      "reminder": "純手工製作，尺寸或縫線難免有些微差異，這也是手作獨一無二的溫度，追求完美的朋友下單前請先斟酌。每套隨貨贈送收納盒＆小毛梳。"
     },
     {
       "id": "85",
@@ -4512,36 +4553,68 @@
       ],
       "variants": [
         {
-          "supply": "預購",
-          "name": "星星腰帶兩件套",
-          "price": 50,
-          "in_stock": true,
-          "image": null
-        },
-        {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "豹紋小洋裝",
           "price": 120,
           "in_stock": true,
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
           "name": "眼鏡 - 4.5cm - 豹紋框透片",
           "price": 35,
           "in_stock": true,
           "image": null
         },
         {
-          "supply": "預購",
+          "supply": "現貨",
+          "name": "星星腰帶兩件套",
+          "price": 50,
+          "in_stock": false,
+          "image": null
+        },
+        {
+          "supply": "現貨",
           "name": "馬海毛質感毛衣 - 深咖",
-          "price": 80,
-          "in_stock": true,
+          "price": 90,
+          "in_stock": false,
           "image": null
         }
       ],
       "description": "ギャル ギャル ギャル！把寶寶打扮成澀谷辣妹的穿搭提案：深咖馬海毛毛衣、豹紋小洋裝、豹紋框眼鏡、星星腰帶兩件套，四樣單品分開選購，想整套帶走或挑一兩件混搭都可以，辣度自己決定。",
       "reminder": null
+    },
+    {
+      "id": "86",
+      "name": "【織女手工系列】蜜桃遮陽髮帶",
+      "category": "headwear",
+      "tags": [
+        "織女手工系列"
+      ],
+      "price": 180,
+      "price_max": null,
+      "original_price": 180,
+      "on_sale": false,
+      "sale_label": null,
+      "status": "sold_out",
+      "body_included": false,
+      "image": "assets/images/products/86-peach-sun-headband.jpg",
+      "gallery": [
+        "assets/images/products/86-peach-sun-headband.jpg",
+        "assets/images/products/gallery/86-2612181484873077.jpg",
+        "assets/images/products/gallery/86-2612181484873076.jpg"
+      ],
+      "variants": [
+        {
+          "supply": "現貨",
+          "name": "蜜桃遮陽髮帶",
+          "price": 180,
+          "in_stock": false,
+          "image": null
+        }
+      ],
+      "description": "寶寶的甜美變身時間到！粉嫩蜜桃色手工編織，搭配立體花邊造型與可愛綁帶，細節滿滿超精緻。特別的遮陽帽簷設計，讓小臉蛋多一分可愛防護，戴上立刻變身萌萌蜜桃小公主，拍照出門都是全場焦點。",
+      "reminder": "純手工製作，尺寸或縫線難免有些微差異，這也是手作獨一無二的溫度，追求完美的朋友下單前請先斟酌。"
     }
   ]
 }
