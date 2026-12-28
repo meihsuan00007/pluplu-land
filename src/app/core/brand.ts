@@ -33,8 +33,15 @@ export const SALES_API_URL =
   'https://script.google.com/macros/s/AKfycbwVMijzBRFtCaAWisDjEme-t5AArJuH0QoZfk_zeb-QKGTNJV4qmPJ-1hJ1zAIHr2IpZA/exec';
 
 /** 首頁「大家的心頭好」排行（對應 products-store.json 的商品編號；
- *  2026-08-28 主理人指定精簡為 4 款：野餐出遊套組（草帽）、好眠套組、眼鏡 4.5cm、牛仔吊帶褲） */
-export const FEATURED_IDS = ['18', '03', '29', '11'];
+ *  2026-08-28 主理人指定精簡為 4 款：野餐出遊套組（草帽）、好眠套組、眼鏡 4.5cm、牛仔吊帶褲；
+ *  2026-12-28 牛仔吊帶褲賣場下架，主理人指定換成條紋睡衣三件套） */
+export const FEATURED_IDS = ['18', '03', '29', '72'];
+
+/** 選品頁「熱銷排行」的前幾名（主理人手動指定，2026-12-28；由第 1 名排起，填商品編號）。
+ *  這裡列的品項固定排在最前面，其餘品項才照銷量統計 API 由多到少、銷量相同時上架新到舊。
+ *  完售品項仍一律排在整頁最底部（core/sort.ts）。
+ *  18 鼠鼠遮陽草帽（野餐出遊套組）、26 珍珠奶茶 - 白、29 眼鏡 4.5cm、03 天使睡衣套裝（好眠套組）、73 珍珠耳環小鼠頭巾 */
+export const HOT_RANK_IDS: readonly string[] = ['18', '26', '29', '03', '73'];
 
 /** 首頁「針織企劃」專區（#knit-collection）的精選品項（輪播針織海報跳到這裡；
  *  2026-08-28 主理人指定：針織開襟小外套、馬海毛質感毛衣、雙層緹花蛋糕裙） */

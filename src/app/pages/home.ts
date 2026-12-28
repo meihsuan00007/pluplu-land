@@ -93,6 +93,7 @@ export class Home {
           tag: i === 0 ? 'TOP 1' : i === 1 ? 'TOP 2' : undefined,
           // 完售品項不標價（歷年作品展示）；多規格不同價顯示「NT$ 最低價 起」
           priceText: it.status === 'available' ? priceLabel(it.price, it.price_max) : undefined,
+          soldOut: it.status === 'sold_out',
           pid: it.id,
         },
       ];
@@ -138,6 +139,13 @@ export class Home {
   /** 選品的價格標示（完售品項不標價；多規格不同價顯示「NT$ 最低價 起」） */
   storePrice(it: StoreItem): string | undefined {
     return it.status === 'available' ? priceLabel(it.price, it.price_max) : undefined;
+  }
+
+  /** 野餐品項對應的選品整項完售（無庫存／已下架）：卡片半透明（Coming Soon 預告不算） */
+  picnicSoldOut(item: PicnicItem): boolean {
+    if (!item.store_id) return false;
+    const store = this.products.storeCatalog()?.items.find((it) => it.id === item.store_id);
+    return store?.status === 'sold_out';
   }
 
   /** 點野餐品項卡片：既有選品開商品詳情，Coming Soon 開預告視窗 */

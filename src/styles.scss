@@ -704,6 +704,10 @@ app-notice .page-hero p.lead{
    少了這行，Safari（iPhone）會用「商品名稱整串不斷行的寬度」當格子的最小寬度，
    雙欄就會被撐破、右邊那張卡被螢幕邊緣切掉（2026-09-18 修）。 */
 .product-card{ position:relative; display:flex; flex-direction:column; min-width:0; }
+/* 完售（無庫存／賣場已下架）卡片：整張 50% 透明，一眼看出買不到；刻意不做黑白（2026-12-28 主理人指定） */
+/* 要寫成 .reveal.in 的組合：檔案後段的滾動淡入 .reveal.in{opacity:1} 權重相同又在後面，只寫 .is-sold-out 會被蓋回 100% */
+.product-card.is-sold-out,
+.product-card.is-sold-out.reveal.in{ opacity:.5; }
 .card-fill{ flex:1 1 auto; min-height:0; }
 /* 全站商品圖統一規格：1:1 正方形＋微圓角 12px＋cover 置中裁切，
    娃寶陳列區、大家的心頭好、選品陳列架共用，不要在個別區塊覆寫比例 */

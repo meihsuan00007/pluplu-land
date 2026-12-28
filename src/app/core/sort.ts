@@ -2,7 +2,9 @@
  *  「上架順序」＝商品目錄 JSON 的原始順序（建檔順序，越後面越新）；
  *  「價格」只排「販售中且有定價」的品項，完售的歷年作品與未定價品一律排在最後（維持原本相對順序）；
  *  「熱銷排行」依銷量統計 API（core/sales.service.ts）由多到少，銷量相同時上架新的在前，
- *  讀不到銷量（斷網、尚未部署 API）時全部當 0，自然退化成上架新到舊。 */
+ *  讀不到銷量（斷網、尚未部署 API）時全部當 0，自然退化成上架新到舊。
+ *  2026-12-28 主理人指定：不論哪一種排序，完售（無庫存／賣場已下架）品項一律排到最底部，
+ *  完售品彼此之間維持該排序方式下的先後。 */
 export type SortKey = 'old' | 'new' | 'price-asc' | 'price-desc' | 'hot';
 
 export const SORT_OPTIONS: readonly { key: SortKey; label: string }[] = [
@@ -37,6 +39,11 @@ export function sortItems<T extends Sortable>(
   key: SortKey,
   salesOf?: (item: T) => number,
 ): T[] {
+  const ordered = orderBy(items, key, salesOf);
+  return [...ordered.filter((it) => it.status !== 'sold_out'), ...ordered.filter((it) => it.status === 'sold_out')];
+}
+
+function orderBy<T extends Sortable>(items: readonly T[], key: SortKey, salesOf?: (item: T) => number): T[] {
   const list = items.slice();
   switch (key) {
     case 'old':

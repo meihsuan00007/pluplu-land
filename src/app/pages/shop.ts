@@ -8,6 +8,7 @@ import {
   HANDMADE_CAT_KEY,
   HANDMADE_CAT_LABEL,
   HANDMADE_TAG,
+  HOT_RANK_IDS,
   SHARE_DISCOUNT,
   assetUrl,
   priceLabel,
@@ -94,7 +95,12 @@ export class Shop {
     );
     // 熱銷排行的銷量對照：讀 salesById 讓資料晚一步到貨時（API 回來）排序自動跟著更新
     const salesById = this.salesById();
-    return sortItems(filtered, this.sortKey(), (it) => salesById.get(it.id) ?? 0).map((it) => ({
+    // 主理人手動指定的前幾名（brand.ts 的 HOT_RANK_IDS）固定排最前面，其餘照銷量
+    const hotScore = (id: string) => {
+      const rank = HOT_RANK_IDS.indexOf(id);
+      return rank >= 0 ? Number.MAX_SAFE_INTEGER - rank : (salesById.get(id) ?? 0);
+    };
+    return sortItems(filtered, this.sortKey(), (it) => hotScore(it.id)).map((it) => ({
       name: it.name,
       image: assetUrl(it.image),
       // 封面輪播：整本相簿（第一張是主圖；只有一張時卡片自動不出現箭頭與圓點）
@@ -103,6 +109,7 @@ export class Shop {
       // 「特價」貼紙已全站移除（2026-08-26 主理人指定），特價品直接顯示特價後價格
       // 完售品項不標價（歷年作品展示）；多規格不同價顯示「NT$ 最低價 起」
       priceText: it.status === 'available' ? priceLabel(it.price, it.price_max) : undefined,
+      soldOut: it.status === 'sold_out',
       pid: it.id,
     }));
   });

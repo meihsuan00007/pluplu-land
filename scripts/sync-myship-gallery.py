@@ -122,6 +122,9 @@ ID_MAP = {
     # #84 小胖蜂套裝洋裝款（2612121476701555）2026-12 賣場併入 #61 成為「洋裝款」，官網移除 #84（缺號）
     # 2026-12-21 全量同步新增
     "2611061424123888": "86",  # 蜜桃遮陽髮帶
+    # 2026-12-28 全量同步新增
+    "2612221490228326": "87",  # 聖誕配色洋裝
+    "2612231492342348": "88",  # 祇園小鼠和服
     "2612111474383532": "85",  # 讓你的小鼠成為澀谷辣妹ギャル吧！
 }
 
@@ -143,7 +146,9 @@ EXCLUDED_IMAGES = {
 }
 
 # 賣場已下架、官網保留展示的品項：沒有賣場相簿，只用官網既有照片組相簿
-KEPT_OFFLINE = {"36", "41", "44", "47"}  # 41 雨衣 2026-12 賣場下架，原本就整項完售，保留展示
+KEPT_OFFLINE = {"36", "41", "44", "47",
+                # 2026-12-28 賣場一次下架 16 項（多半原本就賣完），主理人指定下架品也保留、以半透明完售卡片排在最底部
+                "04", "08", "11", "13", "14", "15", "16", "17", "28", "38", "45", "46", "53", "58", "59", "80"}
 
 # 解析結果少於這個數字就視為賣場頁面改版、直接中止（避免把正確資料洗掉）
 MIN_PRODUCTS = 40
@@ -498,10 +503,17 @@ def main():
             variant_images[pid] = vimgs
         rows.append((pid, p["name"], len(p["images"]), len(entries)))
 
-    # 賣場已下架、官網保留展示的品項：用官網既有照片組相簿
+    # 賣場已下架、官網保留展示的品項：沿用上一次同步時的整本相簿（照片早已下載在 gallery/），
+    # 再補上官網既有主圖與款式圖；否則下架當下相簿會只剩主圖，舊照片還會被下面的清理誤刪（2026-12-28 修正）
+    try:
+        prev_items = json.loads(OUT_JSON.read_text(encoding="utf-8")).get("items", {})
+    except (OSError, ValueError):
+        prev_items = {}
     for pid in sorted(KEPT_OFFLINE):
         kept, seen = [], []
-        for f in local_files_of(pid):
+        prev = [ROOT / p for p in prev_items.get(pid, [])]
+        candidates = [p for p in prev if p.exists()] + [f for f in local_files_of(pid) if f not in prev]
+        for f in candidates:
             fingerprint_ = fingerprint(f)
             same = next((k for k, sf in zip(kept, seen) if distance(fingerprint_, sf) <= DUP_VS_LOCAL), None)
             if same:

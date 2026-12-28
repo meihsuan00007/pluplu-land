@@ -6,7 +6,7 @@ import { BuyButton } from './buy-button';
 
 /** 商品卡片的顯示資料（各頁面把自己的商品資料整理成這個格式再餵進來）。
  *  2026-08-25 起卡片顯示價格（主理人指定格式「NT$ 金額」，用 core/brand.ts 的 priceLabel 產生）；
- *  完售品項不填 priceText（不標價、不做完售標示，當作歷年作品展示）。
+ *  完售品項不填 priceText（不標價），並設 soldOut=true：卡片整張半透明（2026-12-28 主理人指定，取代原本「與販售中同樣呈現」）。
  *  2026-08-31 起 images 有多張時，卡片封面直接可輪播（選品陳列架用）。 */
 export interface ProductCardData {
   name: string;
@@ -20,6 +20,8 @@ export interface ProductCardData {
   note?: string;
   /** 對應 products-store.json 的商品編號；有值時點卡片會開商品詳情視窗 */
   pid?: string;
+  /** 完售（無庫存或賣場已下架）：卡片整張 50% 透明，讓顧客一眼看出買不到（不做黑白） */
+  soldOut?: boolean;
   /** 封面輪播用的完整相簿（第一張＝主圖）。留空或只有一張＝靜態封面，沒有箭頭與圓點 */
   images?: string[];
 }
@@ -62,6 +64,7 @@ function preloadImage(src: string): Promise<void> {
       class="product-card reveal in"
       [class.shop-card]="shopStyle()"
       [class.is-openable]="!!data().pid"
+      [class.is-sold-out]="!!data().soldOut"
       (click)="onCardClick()"
       (keydown.arrowLeft)="onArrow(-1, $event)"
       (keydown.arrowRight)="onArrow(1, $event)"

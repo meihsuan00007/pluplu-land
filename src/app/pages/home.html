@@ -152,6 +152,7 @@
       @for (item of picnic(); track item.id) {
         <div
           class="product-card reveal in"
+          [class.is-sold-out]="picnicSoldOut(item)"
           role="button"
           tabindex="0"
           (click)="openPicnic(item)"
@@ -197,6 +198,7 @@
       @for (it of knit(); track it.id) {
         <div
           class="product-card reveal in"
+          [class.is-sold-out]="it.status === 'sold_out'"
           role="button"
           tabindex="0"
           (click)="openStore(it.id)"

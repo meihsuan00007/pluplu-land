@@ -55,11 +55,17 @@ FULL_PRICE = {
 GIFT_RE = re.compile(r"\s*✨?\s*贈收納.*$")
 
 # 賣場在款式名裡寫的出貨／補貨狀態註記，官網款式名不帶（現貨預購與庫存另外照賣場同步，2026-12-21）
-STATUS_RE = re.compile(r"[（(](?:到貨後上架|暫不補貨)[）)]|[，,]\s*到貨後上架")
+STATUS_RE = re.compile(r"[（(](?:到貨後上架?|暫不補貨|目前斷貨中)[）)]?|[，,]\s*到貨後上架")
 LEAD_RE = re.compile(r"^(?:預購\d+月(?:底|中|初)?前?出貨|不定期掉落現貨)\s*[，,]\s*")
 
 # 「商品名 - 款式」寫法的分隔號（賣場 2026-11 把很多款式名前面加上了商品名）
 PREFIX_RE = re.compile(r"^(.+?)\s*[-－]\s*(.+)$")
+
+# 賣場還沒補上庫存、但主理人指定官網先標成有貨的商品（例：隔天到貨，2026-12-28）。
+# 這些商品的所有款式一律當成有庫存；價格、款式、現貨預購仍照賣場。賣場補上庫存後可以從這裡拿掉。
+FORCE_IN_STOCK = {
+    "73",   # 戴著珍珠耳環的小鼠頭巾：2026-12-29 到貨
+}
 
 # 賣場規格名 → 官網款式名（寫法差很多但其實是同一款；比對用 variant_key 正規化後的鍵）
 NAME_ALIAS = {
@@ -80,7 +86,8 @@ NAME_ALIAS = {
     "69": {"現貨，小毛梳 - 透明": "透明"},
     "77": {"精靈洋裝 - 聖誕限定": "洋裝款", "精靈褲裝 - 聖誕限定": "褲裝款"},             # 賣場品名改成「超好用小工具」，前綴對不上
     "30": {"6cm黑框透片（請備註方框/圓框，沒寫將隨機出貨）": "眼鏡 - 6cm - 黑框透片（請備註方框或圓框）"},
-    "54": {"小羊頭套+澎澎洋裝小羊配色 套裝優惠": "小羊頭套＋澎澎洋裝套裝優惠"},
+    "54": {"小羊頭套+澎澎洋裝小羊配色 套裝優惠": "小羊頭套＋澎澎洋裝套裝優惠",
+           "小羊頭套+澎澎洋裝 套裝優惠": "小羊頭套＋澎澎洋裝套裝優惠"},
     # 新款旗頭一律是彈力繩款，賣場的「粉旗頭」沒寫，官網補上（主理人指定，2026-10-19）
     "32": {"現貨，粉旗頭": "粉旗頭（彈力繩款）"},
     "57": {
@@ -149,6 +156,7 @@ def store_variants(pid, obj, old_rows):
         # 不從名稱中間亂抓（例：「XX（預購款）」不該被當成預購）
         sm = re.match(r"(?:[^，,]*-)?(現貨|預購)", spec)
         bare = LEAD_RE.sub("", re.sub(r"^(現貨|預購中?)\s*[，,]\s*", "", spec).strip()).strip()
+        bare = re.sub(r"\s{2,}", " ", bare)   # 賣場手誤的連續空格（例：「江戶青嵐  - 女款」）
         name = alias.get(spec) or alias.get(bare)
         aliased = name is not None
         # 尾款／訂金這種付款用的規格不是款式，不上官網（主理人指定，2026-10-19）；
@@ -184,7 +192,7 @@ def store_variants(pid, obj, old_rows):
         if not (sale or price):
             raise SkipProduct("#%s 的賣場規格「%s」沒有價格，請到賣場確認後再同步" % (pid, spec))
         # 賣場寫「勿下單」（例：待補圖片勿下單）的款式，官網先當成買不到（2026-12-21）
-        orderable = int(s.get("Inventory") or 0) > 0 and "勿下單" not in (s.get("Cgds_Spec") or "")
+        orderable = (int(s.get("Inventory") or 0) > 0 or pid in FORCE_IN_STOCK) and "勿下單" not in (s.get("Cgds_Spec") or "")
         out.append((supply, name, sale or price, price, orderable))
     if not out:
         raise SkipProduct("#%s 過濾掉瑕疵款與付款用規格（尾款／訂金）後沒有任何款式" % pid)
@@ -280,6 +288,16 @@ def main():
     def repl(m):
         nonlocal changed
         pid, block = m.group(1), m.group(0)
+        # 賣場已下架、官網保留展示的品項：整項標成完售（所有款式無庫存），卡片會半透明排到最底部
+        if pid in gallery.KEPT_OFFLINE and pid not in store:
+            old_rows = site_variants(block.partition("- **variants**:")[2])
+            new_rows = [(r[0], r[1], r[2] or 0, r[2] or 0, False) for r in old_rows]
+            new_block = rewrite_block(block, new_rows) if new_rows else block
+            if new_block != block:
+                changed += 1
+                report.append("#%s %s" % (pid, block.splitlines()[0][4:].strip()))
+                report.append("  ● 賣場已下架：整項改成完售展示")
+            return new_block
         if pid not in store or pid in KEEP_SITE:
             return block
         if not any(not build.DEFECT_RE.search(s.get("Cgds_Spec") or "") for s in store[pid].get("Spec") or []):
